@@ -2,7 +2,7 @@
    기준선: Tooltip (core)
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. */
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, within } from "@storybook/test";
+import { expect, fn, userEvent, within } from "@storybook/test";
 import { Tooltip } from "./Tooltip";
 
 const meta = {
@@ -13,10 +13,10 @@ const meta = {
     layout: "centered",
     docs: { story: { inline: false, iframeHeight: 360 } },
   },
-  args: { label: "Only semantic tokens may be referenced", children: "Token rules", align: "top" },
+  args: { title: "Only semantic tokens may be referenced", children: "Token rules", direction: "top" },
   argTypes: {
-    align: { control: "inline-radio", options: ["top", "bottom", "left", "right"] },
-    label: { control: "text" },
+    direction: { control: "inline-radio", options: ["top", "bottom", "left", "right"] },
+    title: { control: "text" },
   },
 } satisfies Meta<typeof Tooltip>;
 
@@ -24,9 +24,8 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Top: Story = {
-  args: { align: "top" },
+  args: { direction: "top" },
   play: async ({ canvasElement }) => {
-    // document.body 로 렌더되므로 canvasElement 안에서는 찾을 수 없다.
     const canvas = within(document.body);
     void canvasElement;
     await expect(canvas.getByTestId("ds-tooltip")).toBeInTheDocument();
@@ -34,25 +33,36 @@ export const Top: Story = {
 };
 
 export const Bottom: Story = {
-  args: { align: "bottom" },
+  args: { direction: "bottom" },
 };
 
 export const Left: Story = {
-  args: { align: "left" },
+  args: { direction: "left" },
 };
 
 export const Right: Story = {
-  args: { align: "right" },
+  args: { direction: "right" },
 };
 
-/** Every Figma variant side by side, to compare with Figma — Align. */
+export const CloseCallback: Story = {
+  args: { direction: "top", onClose: fn() },
+  play: async ({ canvasElement, args }) => {
+    void canvasElement;
+    const canvas = within(document.body);
+    const closeBtn = await canvas.findByTestId("ds-tooltip-close");
+    await userEvent.click(closeBtn);
+    await expect(args.onClose).toHaveBeenCalledTimes(1);
+  },
+};
+
+/** Every Figma variant side by side, to compare with Figma — Direction. */
 export const Matrix: Story = {
   parameters: { controls: { disable: true } },
   render: (args) => (
     <div style={{ display: "grid", gap: 16 }}>
-      {(["top","bottom","left","right"] as const).map((align) => (
-        <div key={align} style={{ display: "flex", gap: 12, alignItems: "center" }}>
-          <Tooltip {...args} align={align} />
+      {(["top","bottom","left","right"] as const).map((direction) => (
+        <div key={direction} style={{ display: "flex", gap: 12, alignItems: "center" }}>
+          <Tooltip {...args} direction={direction} />
         </div>
       ))}
     </div>
