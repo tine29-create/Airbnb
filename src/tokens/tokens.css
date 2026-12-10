@@ -1,7 +1,7 @@
 /**
  * 생성 파일 — 직접 고치지 마세요. `pnpm ds:tokens` 로 다시 만듭니다.
  * 학생 팔레트: 선언/승인 역할만 적용
- * Figma: 학생 Figma / source 5b71c8d4b11b5abf
+ * Figma: 학생 Figma / source 6cec9cf08573d4f7
  */
 @import "tailwindcss";
 
@@ -13,7 +13,9 @@
   --color-error-01: #FEF8F6;
   --color-error-02: #C13515;
   --color-fills-vibrant-use-plus-lighter-darker-quaternary: #F7F7F7;
+  --color-fills-vibrant-use-plus-lighter-darker-tertiary: #F2F2F2;
   --color-gray-02-10: #FFFFFF;
+  --color-grays-white: #FFFFFF;
   --color-link: #004CC4;
   --color-neutral-01: #F7F7F7;
   --color-neutral-02: #EBEBEB;
@@ -78,9 +80,9 @@
   --font-type-header-22pt-regular: "SF Pro", var(--font-sans);
   --font-type-header-22pt-semibold: "SF Pro", var(--font-sans);
   --font-type-mirco-text-10pt-semibold: "SF Pro", var(--font-sans);
-  --text-body-1: 14px;
-  --text-body-2: 12px;
-  --text-title: 22px;
+  --text-body-1: 16px;  /* synthesized 0.30 */
+  --text-body-2: 14px;  /* synthesized 0.30 */
+  --text-title: 20px;  /* synthesized 0.30 */
   --text-type-body-copy-12pt-regular: 12px;
   --text-type-body-copy-12pt-semibold: 12px;
   --text-type-body-copy-12pt-semibold-underlined: 12px;

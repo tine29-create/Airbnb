@@ -12,13 +12,13 @@
     }
   ],
   "counts": {
-    "primitive": 23,
+    "primitive": 25,
     "layout": 105,
     "semantic": 21
   },
   "bySource": {
-    "declared": 112,
-    "synthesized": 16,
+    "declared": 111,
+    "synthesized": 19,
     "human": 21
   },
   "reviewThreshold": 0.6,
@@ -115,6 +115,33 @@
     },
     {
       "name": "sans",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "body-2",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "body-1",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "title",
       "layer": "layout",
       "confidence": 0.3,
       "reason": {
@@ -361,7 +388,7 @@
   "missingRoles": [],
   "figma": {
     "fileKey": "KgDzCHDACTgd5dUPczSbgN",
-    "importedAt": "2026-12-10T05:49:27.783Z",
+    "importedAt": "2026-12-10T08:07:17.982Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -609,6 +636,28 @@
         "figma": "var(--sds-color-icon-default-default)",
         "tier": "primitive",
         "token": "var-sds-color-icon-default-default",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary",
+        "tier": "primitive",
+        "token": "fills-vibrant-use-plus-lighter-darker-tertiary",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Grays/White",
+        "tier": "primitive",
+        "token": "grays-white",
         "applied": true,
         "how": {
           "ko": "계층 선언 없음 → primitive",
@@ -957,6 +1006,36 @@
       "category": "COLOR",
       "name": "var-sds-color-icon-default-default",
       "cssVar": "--color-var-sds-color-icon-default-default",
+      "value": "#FFFFFF",
+      "hex": "#FFFFFF",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "fills-vibrant-use-plus-lighter-darker-tertiary",
+      "cssVar": "--color-fills-vibrant-use-plus-lighter-darker-tertiary",
+      "value": "#F2F2F2",
+      "hex": "#F2F2F2",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "grays-white",
+      "cssVar": "--color-grays-white",
       "value": "#FFFFFF",
       "hex": "#FFFFFF",
       "ref": null,
@@ -1467,14 +1546,14 @@
       "category": "FONT_SIZE",
       "name": "body-2",
       "cssVar": "--text-body-2",
-      "value": "12px",
+      "value": "14px",
       "hex": null,
       "ref": null,
-      "source": "declared",
-      "confidence": 1,
+      "source": "synthesized",
+      "confidence": 0.3,
       "reason": {
-        "ko": "학생 승인 글자 선택: Body Copy/12pt Regular / Figma fontSize for small body text",
-        "en": "Text style chosen in the student's approved plan: Body Copy/12pt Regular / Figma fontSize for small body text"
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
       }
     },
     {
@@ -1482,14 +1561,14 @@
       "category": "FONT_SIZE",
       "name": "body-1",
       "cssVar": "--text-body-1",
-      "value": "14px",
+      "value": "16px",
       "hex": null,
       "ref": null,
-      "source": "declared",
-      "confidence": 1,
+      "source": "synthesized",
+      "confidence": 0.3,
       "reason": {
-        "ko": "학생 승인 글자 선택: Body Copy/14pt Semibold / Figma fontSize for regular body text",
-        "en": "Text style chosen in the student's approved plan: Body Copy/14pt Semibold / Figma fontSize for regular body text"
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
       }
     },
     {
@@ -1497,14 +1576,14 @@
       "category": "FONT_SIZE",
       "name": "title",
       "cssVar": "--text-title",
-      "value": "22px",
+      "value": "20px",
       "hex": null,
       "ref": null,
-      "source": "declared",
-      "confidence": 1,
+      "source": "synthesized",
+      "confidence": 0.3,
       "reason": {
-        "ko": "학생 승인 글자 선택: Header/22pt Semibold / Figma fontSize for titles",
-        "en": "Text style chosen in the student's approved plan: Header/22pt Semibold / Figma fontSize for titles"
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
       }
     },
     {

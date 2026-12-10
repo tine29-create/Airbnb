@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "5b71c8d4b11b5abf",
-  "generatedAt": "2026-12-10T05:58:52.199Z",
+  "sourceHash": "6cec9cf08573d4f7",
+  "generatedAt": "2026-12-10T13:59:26.362Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -77,6 +77,24 @@
     },
     {
       "name": "sans",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
+    },
+    {
+      "name": "body-2",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
+    },
+    {
+      "name": "body-1",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
+    },
+    {
+      "name": "title",
       "layer": "layout",
       "confidence": 0.3,
       "reason": "기본 layout 보충"
@@ -354,6 +372,16 @@
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"
     },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-tertiary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:grays-white": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
     "RADIUS:md": {
       "source": "declared",
       "confidence": 1,
@@ -520,19 +548,19 @@
       "reason": "기본 layout 보충"
     },
     "FONT_SIZE:body-2": {
-      "source": "declared",
-      "confidence": 1,
-      "reason": "학생 승인 글자 선택: Body Copy/12pt Regular / Figma fontSize for small body text"
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
     },
     "FONT_SIZE:body-1": {
-      "source": "declared",
-      "confidence": 1,
-      "reason": "학생 승인 글자 선택: Body Copy/14pt Semibold / Figma fontSize for regular body text"
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
     },
     "FONT_SIZE:title": {
-      "source": "declared",
-      "confidence": 1,
-      "reason": "학생 승인 글자 선택: Header/22pt Semibold / Figma fontSize for titles"
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 보충"
     },
     "FONT_WEIGHT:regular": {
       "source": "synthesized",
