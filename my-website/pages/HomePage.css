@@ -150,3 +150,18 @@
   max-width: 850px;
   margin: 24px auto 0;
 }
+
+.page-Home__seoul,
+.page-Home__tokyo,
+.page-Home__hong-kong {
+  padding: 32px 80px;
+}
+
+.page-Home__seoul .ds-card,
+.page-Home__tokyo .ds-card,
+.page-Home__hong-kong .ds-card {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 24px;
+  margin-bottom: 24px;
+}
