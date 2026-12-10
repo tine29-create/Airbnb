@@ -1,0 +1,188 @@
+/* RadioButton — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-radiobutton {
+  font-family: var(--font-sans);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}
+
+.ds-radiobutton--group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.ds-radiobutton__legend {
+  padding: 0;
+  margin-bottom: calc(var(--spacing) * 2);
+  color: var(--color-text-secondary);
+}
+
+.ds-radiobutton__options {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+}
+
+.ds-radiobutton--vertical .ds-radiobutton__options {
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+}
+
+/* Single radio / group item: default center-aligned, 12px gap */
+.ds-radiobutton:not(.ds-radiobutton--group),
+.ds-radiobutton__option {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+
+/* Subtext present → top-aligned, 16px gap (Figma: Subtext=on) */
+.ds-radiobutton:not(.ds-radiobutton--group):has(.ds-radiobutton__subtext),
+.ds-radiobutton__option:has(.ds-radiobutton__subtext) {
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 4);
+}
+
+/* 네이티브 input은 접근성·폼 제출용으로만 쓰고, 시각은 커스텀 원이 그린다. */
+.ds-radiobutton__field {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+  cursor: pointer;
+}
+
+/* 커스텀 비주얼 원 — 24×24, full radius */
+.ds-radiobutton__circle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  background: var(--color-bg);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-full);
+}
+
+/* 내부 흰 점 — 8×8, 기본 숨김 */
+.ds-radiobutton__dot {
+  width: calc(var(--spacing) * 2);
+  height: calc(var(--spacing) * 2);
+  border-radius: var(--radius-full);
+  background: var(--color-bg);
+  display: none;
+}
+
+/* Checked: 검은 채움 + 흰 점 */
+.ds-radiobutton__field:checked ~ .ds-radiobutton__circle {
+  background: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.ds-radiobutton__field:checked ~ .ds-radiobutton__circle .ds-radiobutton__dot {
+  display: block;
+}
+
+/* Hover: 테두리 진하게 */
+.ds-radiobutton__field:hover ~ .ds-radiobutton__circle {
+  border-color: var(--color-text);
+}
+
+/* Focus: 32×32 outer ring — 2px border, 4px gap (Figma focus variant) */
+.ds-radiobutton__field:focus-visible ~ .ds-radiobutton__circle::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  border: var(--border-width-thick) solid var(--color-text);
+  border-radius: var(--radius-full);
+  pointer-events: none;
+}
+
+/* Label container — column layout when subtext present */
+.ds-radiobutton__label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  cursor: pointer;
+}
+
+/* Label text — 16px (Figma: Body Copy/16pt Regular) */
+.ds-radiobutton__label-text {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Subtext — 14px, tertiary color (Figma: Body Copy/14pt Regular) */
+.ds-radiobutton__subtext {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-tertiary);
+}
+
+/* Subtext present → top padding to align label with circle */
+.ds-radiobutton:not(.ds-radiobutton--group):has(.ds-radiobutton__subtext) .ds-radiobutton__label,
+.ds-radiobutton__option:has(.ds-radiobutton__subtext) .ds-radiobutton__label {
+  padding-top: calc(var(--spacing) * 0.5);
+}
+
+/* Disabled */
+.ds-radiobutton__field:disabled {
+  cursor: not-allowed;
+}
+
+.ds-radiobutton__field:disabled ~ .ds-radiobutton__circle {
+  border-color: var(--color-text-disabled);
+  background: var(--color-bg);
+}
+
+.ds-radiobutton__field:disabled:checked ~ .ds-radiobutton__circle {
+  background: var(--color-text-disabled);
+  border-color: var(--color-text-disabled);
+}
+
+.ds-radiobutton__field:disabled ~ .ds-radiobutton__label {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-radiobutton__field:disabled ~ .ds-radiobutton__label .ds-radiobutton__subtext {
+  color: var(--color-text-disabled);
+}
+
+/* fieldset disabled (group mode) */
+.ds-radiobutton:disabled,
+fieldset.ds-radiobutton:disabled {
+  opacity: 1;
+}
+
+fieldset.ds-radiobutton:disabled .ds-radiobutton__field {
+  cursor: not-allowed;
+}
+
+fieldset.ds-radiobutton:disabled .ds-radiobutton__circle {
+  border-color: var(--color-text-disabled);
+  background: var(--color-bg);
+}
+
+fieldset.ds-radiobutton:disabled .ds-radiobutton__field:checked ~ .ds-radiobutton__circle {
+  background: var(--color-text-disabled);
+  border-color: var(--color-text-disabled);
+}
+
+fieldset.ds-radiobutton:disabled .ds-radiobutton__label {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+fieldset.ds-radiobutton:disabled .ds-radiobutton__label .ds-radiobutton__subtext {
+  color: var(--color-text-disabled);
+}

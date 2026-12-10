@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airbnb Clone — Vacation Rentals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            airbnb: '#FF385C',
+            'airbnb-dark': '#E31C5F',
+            'airbnb-light': '#FF5A74',
+          },
+          fontFamily: {
+            sans: ['-apple-system','BlinkMacSystemFont','"Segoe UI"','Roboto','Helvetica','Arial','sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #222; margin: 0; }
+    .hide { display: none !important; }
+    .card { transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+    .heart-btn.active svg { fill: #FF385C; stroke: #FF385C; }
+    .category-tab.active { color: #222; border-bottom: 2px solid #222; }
+    .category-tab { color: #777; border-bottom: 2px solid transparent; padding-bottom: 8px; cursor: pointer; white-space: nowrap; }
+    .footer-tab.active { color: #222; font-weight: 600; }
+    .footer-tab { color: #777; cursor: pointer; white-space: nowrap; padding-bottom: 6px; border-bottom: 2px solid transparent; }
+    .sticky-card { position: sticky; top: 100px; }
+    .photo-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 8px; height: 100%; }
+    .photo-grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; cursor: pointer; }
+    .photo-grid img:first-child { grid-row: 1 / 3; border-radius: 12px 0 0 12px; }
+    .photo-grid img:nth-child(2) { border-radius: 0 12px 0 0; }
+    .photo-grid img:nth-child(4) { border-radius: 0 0 12px 0; }
+    .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.92); z-index: 100; display: flex; align-items: center; justify-content: center; }
+    .lightbox img { max-width: 90vw; max-height: 85vh; object-fit: contain; border-radius: 8px; }
+    input[type="date"]::-webkit-calendar-picker-indicator { cursor: pointer; }
+    .step-circle { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; flex-shrink: 0; }
+    .step-circle.active { background: #222; color: #fff; }
+    .step-circle.done { background: #00824C; color: #fff; }
+    .step-circle.pending { background: #ddd; color: #777; }
+    .step-line { height: 2px; flex: 1; background: #ddd; margin: 0 8px; }
+    .step-line.done { background: #00824C; }
+    @media (max-width: 768px) {
+      .photo-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+      .photo-grid img:first-child { grid-row: auto; border-radius: 12px 12px 0 0; }
+      .photo-grid img:nth-child(2),
+      .photo-grid img:nth-child(3),
+      .photo-grid img:nth-child(4) { border-radius: 0; }
+      .photo-grid img:last-child { border-radius: 0 0 12px 12px; }
+    }
+  </style>
+</head>
+<body class="bg-white">
+  <div id="app"></div>
+
+  <script>
+    /* ── Data ─────────────────────────────────────────── */
+    const LISTINGS = [
+      { id:1, city:'Seoul', title:'Modern Loft in Gangnam', subtitle:'Entire rental unit · Gangnam-gu', type:'home', guests:2, bedrooms:1, beds:1, baths:1, price:89, originalPrice:112, rating:4.92, reviews:214, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=900&h=600&fit=crop'],
+        desc:'Sleek, sun-filled loft in the heart of Gangnam with floor-to-ceiling windows, designer furnishings, and a fully equipped kitchen. Steps from subway lines and trendy cafés.',
+        host:'Minji', hostSince:'2018', highlights:['Top 5% of homes','3 min walk to Gangnam Station','Guests love the modern design'],
+        ratings:{cleanliness:4.9,accuracy:4.8,communication:5.0,location:4.9,checkin:5.0,value:4.7}, cleaningFee:35 },
+      { id:2, city:'Seoul', title:'Traditional Hanok Stay', subtitle:'Entire home · Jongno-gu', type:'home', guests:4, bedrooms:2, beds:2, baths:1, price:125, originalPrice:null, rating:4.97, reviews:389, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1580587771525-78b9f30e4344?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1580587771525-78b9f30e4344?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&h=600&fit=crop'],
+        desc:'Experience authentic Korean living in this beautifully restored Hanok. Traditional ondol heated floors, a private courtyard garden, and modern amenities blend seamlessly.',
+        host:'진우', hostSince:'2016', highlights:['Guest favourite','Top 10% of homes','Near Bukchon Hanok Village'],
+        ratings:{cleanliness:4.9,accuracy:4.9,communication:5.0,location:4.8,checkin:5.0,value:4.8}, cleaningFee:45 },
+      { id:3, city:'Seoul', title:'Hongdae Studio with Rooftop', subtitle:'Entire rental unit · Mapo-gu', type:'home', guests:2, bedrooms:0, beds:1, baths:1, price:65, originalPrice:78, rating:4.88, reviews:156, superhost:false, favorite:false,
+        img:'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=900&h=600&fit=crop'],
+        desc:'Compact, stylish studio in vibrant Hongdae with private rooftop access. Surrounded by indie music venues, street art, and the best street food in Seoul.',
+        host:'Soyeon', hostSince:'2020', highlights:['Rooftop access','Heart of Hongdae','Great for couples'],
+        ratings:{cleanliness:4.7,accuracy:4.8,communication:4.9,location:4.9,checkin:4.8,value:4.9}, cleaningFee:25 },
+      { id:4, city:'Seoul', title:'River View Penthouse', subtitle:'Entire rental unit · Yeouido', type:'home', guests:6, bedrooms:3, beds:3, baths:2, price:198, originalPrice:245, rating:4.95, reviews:87, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900&h=600&fit=crop'],
+        desc:'Stunning penthouse overlooking the Han River with panoramic floor-to-ceiling windows, a chef\'s kitchen, and a wraparound terrace. Perfect for families or groups.',
+        host:'Hyunwoo', hostSince:'2017', highlights:['River views','Full chef\'s kitchen','Rare find'],
+        ratings:{cleanliness:5.0,accuracy:4.9,communication:4.9,location:4.8,checkin:5.0,value:4.7}, cleaningFee:65 },
+      { id:5, city:'Tokyo', title:'Shibuya Crossing View', subtitle:'Entire rental unit · Shibuya', type:'home', guests:3, bedrooms:1, beds:2, baths:1, price:110, originalPrice:null, rating:4.94, reviews:412, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1554995207-c18c203602cb?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1554995207-c18c203602cb?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=900&h=600&fit=crop'],
+        desc:'Watch the world\'s busiest intersection from your window. This sleek apartment is steps from Shibuya Station, Meiji Shrine, and the best shopping in Tokyo.',
+        host:'Yuki', hostSince:'2015', highlights:['Top 5% of homes','Shibuya Crossing view','Near Meiji Shrine'],
+        ratings:{cleanliness:4.9,accuracy:5.0,communication:4.9,location:5.0,checkin:4.9,value:4.8}, cleaningFee:40 },
+      { id:6, city:'Tokyo', title:'Asakusa Temple Retreat', subtitle:'Entire home · Taito', type:'home', guests:4, bedrooms:2, beds:2, baths:1, price:95, originalPrice:115, rating:4.91, reviews:278, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=900&h=600&fit=crop'],
+        desc:'Traditional Japanese home near Senso-ji Temple. Tatami rooms, a private garden, and a modern kitchen make this the perfect blend of old and new Tokyo.',
+        host:'Kenji', hostSince:'2016', highlights:['Near Senso-ji Temple','Private garden','Traditional tatami'],
+        ratings:{cleanliness:4.8,accuracy:4.9,communication:5.0,location:4.9,checkin:4.9,value:4.8}, cleaningFee:38 },
+      { id:7, city:'Tokyo', title:'Roppongi Luxury Suite', subtitle:'Hotel room · Minato', type:'hotel', guests:2, bedrooms:1, beds:1, baths:1, price:175, originalPrice:null, rating:4.89, reviews:165, superhost:false, favorite:false,
+        img:'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1590490360182-c33d955e4510?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=900&h=600&fit=crop'],
+        desc:'Five-star hotel suite in the heart of Roppongi. City skyline views, concierge service, spa access, and walking distance to Tokyo Midtown and Mori Art Museum.',
+        host:'Tokyo Grand Hotel', hostSince:'2010', highlights:['Hotel amenities','City skyline views','Concierge service'],
+        ratings:{cleanliness:5.0,accuracy:4.8,communication:4.7,location:4.9,checkin:4.9,value:4.5}, cleaningFee:0 },
+      { id:8, city:'Tokyo', title:'Shinjuku Compact Flat', subtitle:'Entire rental unit · Shinjuku', type:'home', guests:2, bedrooms:0, beds:1, baths:1, price:72, originalPrice:85, rating:4.85, reviews:320, superhost:false, favorite:false,
+        img:'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=900&h=600&fit=crop'],
+        desc:'Efficient, well-designed compact apartment in bustling Shinjuku. Everything you need, steps from the station, Golden Gai, and Memory Lane.',
+        host:'Taro', hostSince:'2019', highlights:['3 min to Shinjuku Station','Near Golden Gai','Efficient layout'],
+        ratings:{cleanliness:4.7,accuracy:4.7,communication:4.8,location:4.9,checkin:4.8,value:4.8}, cleaningFee:28 },
+      { id:9, city:'Hong Kong', title:'Victoria Harbour Flat', subtitle:'Entire rental unit · Tsim Sha Tsui', type:'home', guests:4, bedrooms:2, beds:2, baths:1, price:130, originalPrice:null, rating:4.93, reviews:201, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=900&h=600&fit=crop'],
+        desc:'Stunning harbour-view apartment in the heart of Tsim Sha Tsui. Wake up to the Hong Kong skyline, steps from the Star Ferry and Avenue of Stars.',
+        host:'Mei', hostSince:'2017', highlights:['Harbour views','Heart of TST','Near Star Ferry'],
+        ratings:{cleanliness:4.9,accuracy:4.9,communication:4.9,location:5.0,checkin:4.9,value:4.7}, cleaningFee:42 },
+      { id:10, city:'Hong Kong', title:'Lantau Island Villa', subtitle:'Entire home · Lantau Island', type:'home', guests:8, bedrooms:4, beds:5, baths:3, price:245, originalPrice:295, rating:4.96, reviews:94, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&h=600&fit=crop'],
+        desc:'Spacious tropical villa on Lantau Island with a private pool, lush gardens, and ocean views. The perfect escape from the city, yet close to the airport.',
+        host:'Wing', hostSince:'2015', highlights:['Private pool','Ocean views','Near the Big Buddha'],
+        ratings:{cleanliness:4.9,accuracy:5.0,communication:4.9,location:4.8,checkin:5.0,value:4.8}, cleaningFee:75 },
+      { id:11, city:'Hong Kong', title:'Mong Kok Micro-Apartment', subtitle:'Entire rental unit · Mong Kok', type:'home', guests:2, bedrooms:0, beds:1, baths:1, price:55, originalPrice:68, rating:4.82, reviews:445, superhost:false, favorite:false,
+        img:'https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=900&h=600&fit=crop'],
+        desc:'Cleverly designed micro-apartment in the energetic Mong Kok neighborhood. Everything at your doorstep — night markets, dim sum, and MTR stations.',
+        host:'Fiona', hostSince:'2020', highlights:['Heart of Mong Kok','Near MTR','Great value'],
+        ratings:{cleanliness:4.6,accuracy:4.7,communication:4.8,location:4.9,checkin:4.7,value:4.9}, cleaningFee:20 },
+      { id:12, city:'Hong Kong', title:'Peak View Mansion', subtitle:'Entire rental unit · The Peak', type:'home', guests:6, bedrooms:3, beds:3, baths:2, price:210, originalPrice:null, rating:4.98, reviews:67, superhost:true, favorite:false,
+        img:'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&h=400&fit=crop',
+        photos:['https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&h=600&fit=crop','https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&h=600&fit=crop'],
+        desc:'Luxurious apartment on The Peak with breathtaking panoramic views of Victoria Harbour and the city skyline. A tranquil retreat above the bustling city.',
+        host:'David', hostSince:'2014', highlights:['Panoramic harbour views','Tranquil retreat','Luxury finishes'],
+        ratings:{cleanliness:5.0,accuracy:4.9,communication:5.0,location:4.9,checkin:5.0,value:4.7}, cleaningFee:60 },
+    ];
+
+    const CATEGORIES = [
+      { key:'all', label:'All', icon:'🏠' },
+      { key:'home', label:'Homes', icon:'🏡' },
+      { key:'hotel', label:'Hotels', icon:'🏨' },
+      { key:'experience', label:'Experience', icon:'🎭' },
+      { key:'services', label:'Services', icon:'🛎️' },
+    ];
+
+    const FOOTER_CATS = ['Popular','Arts & culture','Beach','Mountains','Outdoors','Things to do','Travel tips & inspiration','Airbnb-friendly apartments'];
+
+    const DESTINATIONS = [
+      { name:'Seoul', imgs:'https://images.unsplash.com/photo-1538485399081-7191377e8241?w=300&h=200&fit=crop' },
+      { name:'Tokyo', imgs:'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=300&h=200&fit=crop' },
+      { name:'Hong Kong', imgs:'https://images.unsplash.com/photo-1536599018102-9f803c979e13?w=300&h=200&fit=crop' },
+      { name:'Bangkok', imgs:'https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=300&h=200&fit=crop' },
+      { name:'Singapore', imgs:'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=300&h=200&fit=crop' },
+      { name:'Bali', imgs:'https://images.unsplash.com/photo-1537996194473-e28bf3453571?w=300&h=200&fit=crop' },
+    ];
+
+    /* ── State ────────────────────────────────────────── */
+    const state = {
+      page: 'home',
+      selectedListing: null,
+      activeCategory: 'all',
+      searchWhere: '',
+      expandedCities: {},
+      checkIn: '',
+      checkOut: '',
+      guests: 2,
+      photoIndex: 0,
+      lightboxOpen: false,
+      lightboxIndex: 0,
+      checkoutStep: 1,
+      payMethod: 'full',
+      showConfirmModal: false,
+    };
+
+    /* ── Helpers ──────────────────────────────────────── */
+    function fmt(n) { return `$${n}`; }
+    function todayStr() { const d = new Date(); return d.toISOString().split('T')[0]; }
+    function futureStr(days) { const d = new Date(); d.setDate(d.getDate() + days); return d.toISOString().split('T')[0]; }
+    function nightsBetween(a, b) { if (!a || !b) return 0; return Math.max(1, Math.round((new Date(b) - new Date(a)) / 86400000)); }
+    function citySlug(c) { return c.toLowerCase().replace(/\s+/g, '-'); }
+
+    function getFilteredListings() {
+      return LISTINGS.filter(l => {
+        const catMatch = state.activeCategory === 'all' || l.type === state.activeCategory;
+        const searchMatch = !state.searchWhere || l.city.toLowerCase().includes(state.searchWhere.toLowerCase()) || l.title.toLowerCase().includes(state.searchWhere.toLowerCase()) || l.subtitle.toLowerCase().includes(state.searchWhere.toLowerCase());
+        return catMatch && searchMatch;
+      });
+    }
+
+    function calcPricing(listing) {
+      const nights = nightsBetween(state.checkIn, state.checkOut) || 1;
+      const nightlyRate = listing.price;
+      const subtotal = nightlyRate * nights;
+      const discount = nights >= 7 ? Math.round(subtotal * 0.15) : nights >= 3 ? Math.round(subtotal * 0.10) : 0;
+      const cleaningFee = listing.cleaningFee || 35;
+      const serviceFee = Math.round((subtotal - discount) * 0.12);
+      const total = subtotal - discount + cleaningFee + serviceFee;
+      return { nights, nightlyRate, subtotal, discount, cleaningFee, serviceFee, total };
+    }
+
+    /* ── Navigation ───────────────────────────────────── */
+    function goHome() { state.page = 'home'; state.selectedListing = null; render(); window.scrollTo(0, 0); }
+    function goDetail(id) {
+      const l = LISTINGS.find(x => x.id === id);
+      if (!l) return;
+      state.page = 'detail';
+      state.selectedListing = l;
+      state.checkIn = todayStr();
+      state.checkOut = futureStr(4);
+      state.photoIndex = 0;
+      render();
+      window.scrollTo(0, 0);
+    }
+    function goConfirm() {
+      if (!state.selectedListing) return;
+      state.page = 'confirm';
+      state.checkoutStep = 1;
+      render();
+      window.scrollTo(0, 0);
+    }
+    function goBack() {
+      if (state.page === 'confirm') { state.page = 'detail'; }
+      else if (state.page === 'detail') { state.page = 'home'; state.selectedListing = null; }
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    /* ── Render ───────────────────────────────────────── */
+    function render() {
+      const app = document.getElementById('app');
+      let html = renderHeader();
+      if (state.page === 'home') html += renderHome();
+      else if (state.page === 'detail') html += renderDetail();
+      else if (state.page === 'confirm') html += renderConfirm();
+      html += renderFooter();
+      if (state.lightboxOpen) html += renderLightbox();
+      if (state.showConfirmModal) html += renderConfirmModal();
+      app.innerHTML = html;
+      attachEvents();
+    }
+
+    /* ── Header ───────────────────────────────────────── */
+    function renderHeader() {
+      return `
+      <header class="border-b border-gray-200 bg-white sticky top-0 z-50">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-10 h-[80px] flex items-center justify-between">
+          <a onclick="goHome()" class="cursor-pointer flex items-center gap-1">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="#FF385C"><path d="M16 1C7.7 1 1 7.7 1 16c0 4.3 1.8 8.2 4.7 11l.2.2 8.6 7.3c.4.3.9.5 1.5.5s1.1-.2 1.5-.5l8.6-7.3.2-.2C29.2 24.2 31 20.3 31 16 31 7.7 24.3 1 16 1zm0 4.7c1.9 0 3.6.7 4.9 1.9l.2.2c.1.1.2.2.3.4.4.5.7 1 1 1.6.6 1.3 1 2.8 1 4.4 0 2.1-.7 4-1.8 5.6l-.1.1-5.5 6.3-5.5-6.3-.1-.1C9.3 18.2 8.6 16.3 8.6 14.2c0-1.6.4-3.1 1-4.4.3-.6.6-1.1 1-1.6.1-.2.2-.3.3-.4l.2-.2C12.4 6.4 14.1 5.7 16 5.7zm0 3.2c-1.2 0-2.3.5-3.1 1.3l-.1.1c-.1.1-.1.1-.2.3-.2.3-.4.7-.6 1.1-.3.8-.5 1.7-.5 2.7 0 1.4.5 2.7 1.2 3.8l.1.1 3.2 3.7 3.2-3.7.1-.1c.8-1.1 1.2-2.4 1.2-3.8 0-1-.2-1.9-.5-2.7-.2-.4-.4-.8-.6-1.1-.1-.2-.1-.2-.2-.3l-.1-.1c-.8-.8-1.9-1.3-3.1-1.3z"/></svg>
+            <span class="text-airbnb font-bold text-xl hidden sm:inline">airbnb</span>
+          </a>
+          <nav class="flex items-center gap-1">
+            <a onclick="goHome()" class="cursor-pointer px-4 py-3 text-sm font-medium text-gray-700 hover:text-gray-900 border-b-2 border-transparent hover:border-gray-900 transition">Home</a>
+            <a class="cursor-pointer px-4 py-3 text-sm text-gray-500 hover:text-gray-900 transition hidden md:inline">Experiences</a>
+            <a class="cursor-pointer px-4 py-3 text-sm text-gray-500 hover:text-gray-900 transition hidden md:inline">Hosting</a>
+            <div class="ml-2 flex items-center gap-3 border border-gray-200 rounded-full px-4 py-2 shadow-sm hover:shadow-md transition cursor-pointer">
+              <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+              <div class="w-8 h-8 bg-gray-500 rounded-full flex items-center justify-center">
+                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v2h20v-2c0-3.3-6.7-5-10-5z"/></svg>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>`;
+    }
+
+    /* ── Home Page ────────────────────────────────────── */
+    function renderHome() {
+      const filtered = getFilteredListings();
+      const cities = ['Seoul','Tokyo','Hong Kong'];
+      let html = '';
+
+      /* Hero */
+      html += `
+      <section class="bg-airbnb text-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-10 py-14 md:py-20 text-center">
+          <h1 class="text-3xl md:text-5xl font-extrabold leading-tight max-w-3xl mx-auto">Find stays that feel like home — wherever the trip takes you.</h1>
+          <!-- Search bar -->
+          <div class="mt-10 bg-white rounded-full shadow-lg flex flex-col md:flex-row items-stretch max-w-3xl mx-auto overflow-hidden">
+            <div class="flex-1 px-6 py-3 border-b md:border-b-0 md:border-r border-gray-200">
+              <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wide">Where</label>
+              <input id="searchWhere" type="text" placeholder="Search destinations" value="${state.searchWhere}" class="w-full text-sm text-gray-600 outline-none bg-transparent placeholder-gray-400 mt-0.5" />
+            </div>
+            <div class="flex-1 px-6 py-3 border-b md:border-b-0 md:border-r border-gray-200">
+              <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wide">Check in</label>
+              <input id="searchCheckIn" type="date" value="${state.checkIn}" class="w-full text-sm text-gray-600 outline-none bg-transparent mt-0.5" />
+            </div>
+            <div class="flex-1 px-6 py-3 border-b md:border-b-0 md:border-r border-gray-200">
+              <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wide">Check out</label>
+              <input id="searchCheckOut" type="date" value="${state.checkOut}" class="w-full text-sm text-gray-600 outline-none bg-transparent mt-0.5" />
+            </div>
+            <div class="flex-1 px-6 py-3">
+              <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wide">Who</label>
+              <input id="searchGuests" type="number" min="1" max="16" value="${state.guests}" class="w-full text-sm text-gray-600 outline-none bg-transparent mt-0.5" />
+            </div>
+            <button onclick="doSearch()" class="flex items-center justify-center gap-2 bg-airbnb hover:bg-airbnb-dark text-white px-6 py-3 m-2 rounded-full font-semibold text-sm transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              Search
+            </button>
+          </div>
+        </div>
+      </section>`;
+
+      /* Category tabs */
+      html += `
+      <section class="max-w-[1440px] mx-auto px-6 md:px-10 pt-6">
+        <div class="flex gap-6 overflow-x-auto pb-2 scrollbar-hide">
+          ${CATEGORIES.map(c => `
+            <button onclick="setCategory('${c.key}')" class="category-tab flex flex-col items-center gap-1 text-sm ${state.activeCategory === c.key ? 'active' : ''}">
+              <span class="text-xl">${c.icon}</span>
+              <span>${c.label}</span>
+            </button>
+          `).join('')}
+        </div>
+      </section>`;
+
+      /* Listings by city */
+      cities.forEach(city => {
+        const cityListings = filtered.filter(l => l.city === city);
+        if (!cityListings.length) return;
+        const expanded = state.expandedCities[city];
+        const visible = expanded ? cityListings : cityListings.slice(0, 4);
+        html += `
+        <section class="max-w-[1440px] mx-auto px-6 md:px-10 mt-10">
+          <h2 class="text-2xl font-bold mb-5">${city}</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${visible.map(l => renderCard(l)).join('')}
+          </div>
+          ${cityListings.length > 4 ? `
+          <div class="mt-6 text-center">
+            <button onclick="toggleExpand('${city}')" class="px-6 py-2.5 border border-gray-900 rounded-lg text-sm font-semibold hover:bg-gray-50 transition">
+              ${expanded ? 'Show less' : 'Show more'}
+            </button>
+          </div>` : ''}
+        </section>`;
+      });
+
+      if (!filtered.length) {
+        html += `<div class="max-w-[1440px] mx-auto px-6 md:px-10 mt-16 text-center text-gray-500 text-lg">No listings match your search.</div>`;
+      }
+
+      html += `<div class="h-16"></div>`;
+      return html;
+    }
+
+    function renderCard(l) {
+      const disc = l.originalPrice ? Math.round((1 - l.price / l.originalPrice) * 100) : 0;
+      return `
+      <div class="card cursor-pointer" onclick="goDetail(${l.id})">
+        <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-gray-100">
+          <img src="${l.img}" alt="${l.title}" class="w-full h-full object-cover" loading="lazy" />
+          ${l.superhost ? '<span class="absolute top-3 left-3 bg-white text-xs font-bold px-2.5 py-1 rounded-full shadow">Superhost</span>' : ''}
+          <button onclick="event.stopPropagation();toggleWish(${l.id})" class="heart-btn absolute top-3 right-3 ${l.favorite ? 'active' : ''}">
+            <svg class="w-6 h-6" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <div class="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1">
+            ${[0,1,2,3].map(i => `<span class="w-1.5 h-1.5 rounded-full ${i===0?'bg-white':'bg-white/50'}"></span>`).join('')}
+          </div>
+        </div>
+        <div class="mt-3">
+          <div class="flex justify-between items-start">
+            <h3 class="font-semibold text-[15px] truncate pr-2">${l.city}, ${l.city === 'Seoul' ? 'South Korea' : l.city === 'Tokyo' ? 'Japan' : 'Hong Kong'}</h3>
+            <span class="flex items-center gap-1 text-sm flex-shrink-0">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              ${l.rating}
+            </span>
+          </div>
+          <p class="text-gray-500 text-sm truncate">${l.subtitle}</p>
+          <p class="text-gray-500 text-sm">${l.beds} bed${l.beds!==1?'s':''} · ${l.bedrooms} bedroom${l.bedrooms!==1?'s':''}</p>
+          <p class="mt-1 text-sm">
+            <span class="font-semibold">${fmt(l.price)}</span> night
+            ${l.originalPrice ? `<span class="text-gray-400 line-through ml-1">${fmt(l.originalPrice)}</span>` : ''}
+            ${disc > 0 ? `<span class="text-airbnb font-medium ml-1">${disc}% off</span>` : ''}
+          </p>
+        </div>
+      </div>`;
+    }
+
+    /* ── Detail Page ──────────────────────────────────── */
+    function renderDetail() {
+      const l = state.selectedListing;
+      if (!l) return '';
+      const pricing = calcPricing(l);
+      const country = l.city === 'Seoul' ? 'South Korea' : l.city === 'Tokyo' ? 'Japan' : 'Hong Kong';
+      const subtitle = `${l.bedrooms ? 'Entire home' : 'Entire rental unit'} in ${l.city}, ${country} · ${l.guests} guests · ${l.bedrooms} bedroom${l.bedrooms!==1?'s':''} · ${l.beds} bed${l.beds!==1?'s':''} · ${l.baths} bathroom${l.baths!==1?'s':''}`;
+
+      let html = `
+      <div class="max-w-[1130px] mx-auto px-6 md:px-10 pt-6">
+        <!-- Back + Title row -->
+        <div class="flex items-center justify-between mb-4">
+          <button onclick="goBack()" class="flex items-center gap-2 text-sm font-semibold hover:underline">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Back
+          </button>
+        </div>
+        <h1 class="text-2xl md:text-[26px] font-bold mb-1">${l.title}</h1>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm mb-5">
+          <button class="flex items-center gap-1 hover:underline">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+            Share
+          </button>
+          <button onclick="toggleWish(${l.id})" class="flex items-center gap-1 hover:underline">
+            <svg class="w-4 h-4" fill="${l.favorite?'#FF385C':'none'}" stroke="${l.favorite?'#FF385C':'currentColor'}" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Save
+          </button>
+        </div>
+
+        <!-- Photo grid -->
+        <div class="relative rounded-xl overflow-hidden h-[300px] md:h-[460px] mb-8 bg-gray-100">
+          <div class="photo-grid">
+            ${l.photos.map((p, i) => `
+              <img src="${p}" alt="Photo ${i+1}" onclick="openLightbox(${i})" loading="lazy" />
+            `).join('')}
+          </div>
+          <button onclick="openLightbox(0)" class="absolute bottom-4 right-4 bg-white text-sm font-semibold px-4 py-2 rounded-lg border border-gray-900 hover:bg-gray-50 transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            All photos
+          </button>
+        </div>
+
+        <!-- Content grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Left column -->
+          <div class="lg:col-span-2">
+            <h2 class="text-xl font-semibold mb-1">${subtitle}</h2>
+            <div class="flex items-center gap-2 text-sm mb-6">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span class="font-semibold">${l.rating}</span>
+              <span class="text-gray-500">·</span>
+              ${l.superhost ? '<span class="font-semibold">Guest favourite</span><span class="text-gray-500">·</span>' : ''}
+              <span class="underline font-semibold">${l.reviews} Reviews</span>
+            </div>
+
+            <!-- Highlights -->
+            <div class="space-y-5 pb-6 border-b border-gray-200">
+              <div class="flex gap-4 items-start">
+                <svg class="w-6 h-6 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 15l-3 3-3-3V5a3 3 0 016 0v10zm6-3l3 3-3 3V5a3 3 0 00-6 0v10z"/></svg>
+                <div><p class="font-semibold text-[15px]">Top ${l.ratings.cleanliness >= 4.9 ? '10%' : '20%'} of homes</p><p class="text-sm text-gray-500">This home ranks in the top tier based on ratings, reviews, and reliability.</p></div>
+              </div>
+              <div class="flex gap-4 items-start">
+                <svg class="w-6 h-6 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div><p class="font-semibold text-[15px]">Great location</p><p class="text-sm text-gray-500">95% of recent guests gave the location a 5-star rating.</p></div>
+              </div>
+              <div class="flex gap-4 items-start">
+                <svg class="w-6 h-6 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                <div><p class="font-semibold text-[15px]">Roomy home with a full kitchen</p><p class="text-sm text-gray-500">Plenty of space and a well-equipped kitchen for cooking at home.</p></div>
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="py-6 border-b border-gray-200">
+              <p class="text-[15px] leading-relaxed text-gray-700">${l.desc}</p>
+              <button class="mt-3 text-sm font-semibold underline flex items-center gap-1">Show more <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
+
+            <!-- Rooms -->
+            <div class="py-6 border-b border-gray-200">
+              <h3 class="text-xl font-semibold mb-4">Where you'll sleep</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                ${l.bedrooms >= 1 ? `
+                <div class="border border-gray-200 rounded-xl p-5">
+                  <p class="font-semibold text-sm mb-2">Bedroom 1</p>
+                  <p class="text-sm text-gray-500">1 double bed</p>
+                </div>` : ''}
+                ${l.bedrooms >= 2 ? `
+                <div class="border border-gray-200 rounded-xl p-5">
+                  <p class="font-semibold text-sm mb-2">Bedroom 2</p>
+                  <p class="text-sm text-gray-500">1 double bed</p>
+                </div>` : ''}
+                ${l.bedrooms === 0 ? `
+                <div class="border border-gray-200 rounded-xl p-5">
+                  <p class="font-semibold text-sm mb-2">Common space</p>
+                  <p class="text-sm text-gray-500">1 sofa bed</p>
+                </div>` : ''}
+              </div>
+            </div>
+
+            <!-- Rating bars -->
+            <div class="py-6 border-b border-gray-200">
+              <div class="flex items-center gap-3 mb-5">
+                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span class="text-xl font-bold">${l.rating}</span>
+                <span class="text-gray-500">·</span>
+                <span class="text-xl font-bold">${l.superhost ? 'Guest favourite' : 'Highly rated'}</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-3">
+                ${Object.entries(l.ratings).map(([k, v]) => `
+                <div class="flex items-center gap-4">
+                  <span class="text-sm capitalize w-28">${k}</span>
+                  <div class="flex-1 h-1 bg-gray-200 rounded-full overflow-hidden"><div class="h-full bg-gray-900 rounded-full" style="width:${(v/5)*100}%"></div></div>
+                  <span class="text-sm font-semibold w-8 text-right">${v}</span>
+                </div>`).join('')}
+              </div>
+              <button class="mt-6 px-6 py-2.5 border border-gray-900 rounded-lg text-sm font-semibold hover:bg-gray-50 transition">Show all ${l.reviews} reviews</button>
+            </div>
+
+            <!-- Host -->
+            <div class="py-6">
+              <div class="flex items-center gap-4 mb-4">
+                <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold text-lg">${l.host[0]}</div>
+                <div>
+                  <p class="font-semibold">Hosted by ${l.host}</p>
+                  <p class="text-sm text-gray-500">${l.superhost ? 'Superhost' : ''} · Hosting since ${l.hostSince}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: Booking card -->
+          <div class="lg:col-span-1">
+            <div class="sticky-card border border-gray-200 rounded-xl shadow-lg p-6">
+              <div class="flex items-baseline gap-1 mb-1">
+                <span class="text-xl font-bold">${fmt(l.price)}</span>
+                <span class="text-sm text-gray-500"> night</span>
+                ${l.originalPrice ? `<span class="text-sm text-gray-400 line-through ml-2">${fmt(l.originalPrice)}</span>` : ''}
+              </div>
+              <div class="flex items-center gap-1 text-sm mb-5">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span class="font-semibold">${l.rating}</span>
+                <span class="text-gray-400">·</span>
+                <span class="text-gray-500 underline">${l.reviews} reviews</span>
+              </div>
+
+              <div class="border border-gray-300 rounded-lg overflow-hidden mb-4">
+                <div class="grid grid-cols-2 border-b border-gray-300">
+                  <div class="p-3 border-r border-gray-300">
+                    <label class="block text-[10px] font-bold uppercase">Check-in</label>
+                    <input id="detailCheckIn" type="date" value="${state.checkIn}" class="w-full text-sm outline-none bg-transparent" />
+                  </div>
+                  <div class="p-3">
+                    <label class="block text-[10px] font-bold uppercase">Checkout</label>
+                    <input id="detailCheckOut" type="date" value="${state.checkOut}" class="w-full text-sm outline-none bg-transparent" />
+                  </div>
+                </div>
+                <div class="p-3">
+                  <label class="block text-[10px] font-bold uppercase">Guests</label>
+                  <select id="detailGuests" class="w-full text-sm outline-none bg-transparent cursor-pointer">
+                    ${[1,2,3,4,5,6,7,8,9,10,12,14,16].map(n => `<option value="${n}" ${state.guests===n?'selected':''}>${n} guest${n>1?'s':''}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+
+              <button onclick="doReserve()" class="w-full bg-gradient-to-r from-[#E61E4D] via-[#E31C5F] to-[#D70466] hover:opacity-90 text-white font-bold py-3.5 rounded-lg text-base transition">
+                Reserve
+              </button>
+              <p class="text-center text-sm text-gray-500 mt-2">You won't be charged yet</p>
+
+              <div class="mt-5 space-y-3 text-[15px]">
+                <div class="flex justify-between">
+                  <span class="underline text-gray-700">${fmt(l.price)} × ${pricing.nights} night${pricing.nights!==1?'s':''}</span>
+                  <span>${fmt(pricing.nightlyRate * pricing.nights)}</span>
+                </div>
+                ${pricing.discount > 0 ? `
+                <div class="flex justify-between text-airbnb">
+                  <span class="underline">Long-stay discount</span>
+                  <span>-${fmt(pricing.discount)}</span>
+                </div>` : ''}
+                <div class="flex justify-between">
+                  <span class="underline text-gray-700">Cleaning fee</span>
+                  <span>${fmt(pricing.cleaningFee)}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="underline text-gray-700">Service fee</span>
+                  <span>${fmt(pricing.serviceFee)}</span>
+                </div>
+                <div class="border-t border-gray-200 pt-3 flex justify-between font-semibold">
+                  <span>Total before taxes</span>
+                  <span>${fmt(pricing.total)}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-16"></div>`;
+
+      return html;
+    }
+
+    /* ── Confirm & Pay ────────────────────────────────── */
+    function renderConfirm() {
+      const l = state.selectedListing;
+      if (!l) return '';
+      const pricing = calcPricing(l);
+      const step = state.checkoutStep;
+
+      let html = `
+      <div class="max-w-[1130px] mx-auto px-6 md:px-10 pt-6">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- Left column -->
+          <div class="lg:col-span-2">
+            <button onclick="goBack()" class="flex items-center gap-2 text-sm font-semibold hover:underline mb-6">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Back
+            </button>
+            <h1 class="text-2xl md:text-3xl font-bold mb-8">Confirm and pay</h1>
+
+            <!-- Step indicator -->
+            <div class="flex items-center mb-10 max-w-md">
+              <div class="step-circle ${step >= 1 ? (step > 1 ? 'done' : 'active') : 'pending'}">${step > 1 ? '✓' : '1'}</div>
+              <div class="step-line ${step > 1 ? 'done' : ''}"></div>
+              <div class="step-circle ${step >= 2 ? (step > 2 ? 'done' : 'active') : 'pending'}">${step > 2 ? '✓' : '2'}</div>
+              <div class="step-line ${step > 2 ? 'done' : ''}"></div>
+              <div class="step-circle ${step >= 3 ? 'active' : 'pending'}">3</div>
+            </div>
+
+            <!-- Step 1: Choose when to pay -->
+            <div class="${step === 1 ? '' : 'hide'}">
+              <h2 class="text-lg font-semibold mb-5">Choose when to pay</h2>
+              <div class="space-y-3 mb-8">
+                <label class="flex items-start gap-4 p-5 border rounded-xl cursor-pointer ${state.payMethod==='full'?'border-gray-900 border-2':'border-gray-200'} hover:border-gray-400 transition">
+                  <input type="radio" name="payMethod" value="full" ${state.payMethod==='full'?'checked':''} onchange="state.payMethod='full';render()" class="mt-1 accent-gray-900" />
+                  <div>
+                    <p class="font-semibold">Pay in full now</p>
+                    <p class="text-sm text-gray-500">Pay the full amount of <strong>${fmt(pricing.total)}</strong> now.</p>
+                  </div>
+                </label>
+                <label class="flex items-start gap-4 p-5 border rounded-xl cursor-pointer ${state.payMethod==='deferred'?'border-gray-900 border-2':'border-gray-200'} hover:border-gray-400 transition">
+                  <input type="radio" name="payMethod" value="deferred" ${state.payMethod==='deferred'?'checked':''} onchange="state.payMethod='deferred';render()" class="mt-1 accent-gray-900" />
+                  <div>
+                    <p class="font-semibold">Pay part now, part later</p>
+                    <p class="text-sm text-gray-500">Pay ${fmt(Math.round(pricing.total * 0.5))} now, and the rest (${fmt(pricing.total - Math.round(pricing.total * 0.5))}) before your trip.</p>
+                  </div>
+                </label>
+                <label class="flex items-start gap-4 p-5 border rounded-xl cursor-pointer ${state.payMethod==='klarna'?'border-gray-900 border-2':'border-gray-200'} hover:border-gray-400 transition">
+                  <input type="radio" name="payMethod" value="klarna" ${state.payMethod==='klarna'?'checked':''} onchange="state.payMethod='klarna';render()" class="mt-1 accent-gray-900" />
+                  <div>
+                    <p class="font-semibold">Pay in 3 payments with Klarna</p>
+                    <p class="text-sm text-gray-500">3 interest-free payments of ${fmt(Math.ceil(pricing.total / 3))}. <span class="underline">Learn more</span></p>
+                  </div>
+                </label>
+              </div>
+              <button onclick="state.checkoutStep=2;render();window.scrollTo(0,0)" class="bg-gray-900 hover:bg-gray-800 text-white font-semibold px-8 py-3 rounded-lg transition">Next</button>
+            </div>
+
+            <!-- Step 2: Payment method -->
+            <div class="${step === 2 ? '' : 'hide'}">
+              <h2 class="text-lg font-semibold mb-5">Add a payment method</h2>
+              <div class="space-y-4 mb-8 max-w-lg">
+                <div>
+                  <label class="block text-sm font-medium mb-1.5">Card number</label>
+                  <input type="text" placeholder="1234 5678 9012 3456" maxlength="19" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition" />
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-sm font-medium mb-1.5">Expiration</label>
+                    <input type="text" placeholder="MM/YY" maxlength="5" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition" />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium mb-1.5">CVV</label>
+                    <input type="text" placeholder="123" maxlength="4" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-1.5">Name on card</label>
+                  <input type="text" placeholder="Full name" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition" />
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-sm font-medium mb-1.5">Billing postal/ZIP code</label>
+                    <input type="text" placeholder="10001" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition" />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium mb-1.5">Country/Region</label>
+                    <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-gray-900 transition bg-white cursor-pointer">
+                      <option>United States</option><option>United Kingdom</option><option>South Korea</option><option>Japan</option><option>Hong Kong</option><option>Canada</option><option>Australia</option><option>Germany</option><option>France</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="flex gap-3">
+                <button onclick="state.checkoutStep=1;render();window.scrollTo(0,0)" class="px-6 py-3 border border-gray-900 rounded-lg text-sm font-semibold hover:bg-gray-50 transition">Back</button>
+                <button onclick="state.checkoutStep=3;render();window.scrollTo(0,0)" class="bg-gray-900 hover:bg-gray-800 text-white font-semibold px-8 py-3 rounded-lg transition">Next</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Review -->
+            <div class="${step === 3 ? '' : 'hide'}">
+              <h2 class="text-lg font-semibold mb-5">Review your reservation</h2>
+
+              <div class="border border-gray-200 rounded-xl p-6 mb-6">
+                <h3 class="font-semibold mb-3">Ground rules</h3>
+                <ul class="space-y-2 text-sm text-gray-600">
+                  <li class="flex gap-2"><span>•</span> Follow the house rules (check with your host).</li>
+                  <li class="flex gap-2"><span>•</span> Treat the host's home like it's your own.</li>
+                  <li class="flex gap-2"><span>•</span> No smoking and no parties in most homes.</li>
+                </ul>
+              </div>
+
+              <div class="border border-gray-200 rounded-xl p-6 mb-6">
+                <h3 class="font-semibold mb-3">Cancellation policy</h3>
+                <p class="text-sm text-gray-600">Free cancellation before ${state.checkIn}. Cancel within 48 hours of check-in for a partial refund.</p>
+              </div>
+
+              <div class="flex gap-3">
+                <button onclick="state.checkoutStep=2;render();window.scrollTo(0,0)" class="px-6 py-3 border border-gray-900 rounded-lg text-sm font-semibold hover:bg-gray-50 transition">Back</button>
+                <button onclick="state.showConfirmModal=true;render()" class="bg-gradient-to-r from-[#E61E4D] via-[#E31C5F] to-[#D70466] hover:opacity-90 text-white font-bold px-8 py-3 rounded-lg transition">Confirm and pay</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: Booking summary -->
+          <div class="lg:col-span-1">
+            <div class="border border-gray-200 rounded-xl p-6 sticky top-[100px]">
+              <div class="flex gap-4 mb-5">
+                <img src="${l.img}" alt="${l.title}" class="w-20 h-20 rounded-lg object-cover flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-sm">STAY ${String(l.id).padStart(4,'0')}</p>
+                  <p class="text-sm text-gray-500 truncate">${l.title}</p>
+                  <div class="flex items-center gap-1 text-sm mt-1">
+                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span class="font-semibold">${l.rating}</span>
+                    <span class="text-gray-400">(${l.reviews})</span>
+                  </div>
+                  ${l.superhost ? '<span class="inline-block mt-1 text-xs bg-gray-100 px-2 py-0.5 rounded-full font-semibold">⭐ Guest favourite</span>' : ''}
+                </div>
+              </div>
+
+              <div class="border-t border-gray-200 pt-4 space-y-3 text-sm">
+                <p class="text-xs font-bold text-gray-500 uppercase">Your trip</p>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <p class="font-semibold">Dates</p>
+                    <p class="text-gray-500">${state.checkIn} – ${state.checkOut}</p>
+                  </div>
+                  <button onclick="goBack()" class="text-sm font-semibold underline">Change</button>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <p class="font-semibold">Guests</p>
+                    <p class="text-gray-500">${state.guests} guest${state.guests>1?'s':''}</p>
+                  </div>
+                  <button onclick="goBack()" class="text-sm font-semibold underline">Change</button>
+                </div>
+              </div>
+
+              ${l.superhost ? `
+              <div class="border-t border-gray-200 mt-4 pt-4">
+                <p class="text-sm text-green-700 font-semibold">✓ Free cancellation before ${state.checkIn}</p>
+              </div>` : ''}
+
+              <div class="border-t border-gray-200 mt-4 pt-4 space-y-2.5 text-[15px]">
+                <p class="font-semibold mb-2">Price details</p>
+                <div class="flex justify-between">
+                  <span class="underline text-gray-600">${fmt(l.price)} × ${pricing.nights} night${pricing.nights!==1?'s':''}</span>
+                  <span>${fmt(pricing.nightlyRate * pricing.nights)}</span>
+                </div>
+                ${pricing.discount > 0 ? `
+                <div class="flex justify-between text-airbnb">
+                  <span class="underline">Long-stay discount</span>
+                  <span>-${fmt(pricing.discount)}</span>
+                </div>` : ''}
+                <div class="flex justify-between">
+                  <span class="underline text-gray-600">Cleaning fee</span>
+                  <span>${fmt(pricing.cleaningFee)}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="underline text-gray-600">Service fee</span>
+                  <span>${fmt(pricing.serviceFee)}</span>
+                </div>
+                <div class="border-t border-gray-200 pt-2.5 flex justify-between font-semibold">
+                  <span>Total</span>
+                  <span>${fmt(pricing.total)}</span>
+                </div>
+              </div>
+
+              <div class="mt-5 bg-gray-50 rounded-xl p-4 border border-gray-200">
+                <p class="text-sm font-semibold text-airbnb">🔥 This is a rare find</p>
+                <p class="text-sm text-gray-500 mt-1">${l.title} is usually booked.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-16"></div>`;
+
+      return html;
+    }
+
+    /* ── Footer ───────────────────────────────────────── */
+    function renderFooter() {
+      return `
+      <footer class="bg-gray-50 border-t border-gray-200 mt-8">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-10 py-12">
+          <!-- Inspiration -->
+          <h3 class="text-lg font-bold mb-4">Inspiration for future getaways</h3>
+          <div class="flex gap-4 overflow-x-auto pb-3 mb-6">
+            ${FOOTER_CATS.map((c, i) => `<button class="footer-tab text-sm ${i===0?'active':''}" onclick="this.parentElement.querySelectorAll('.footer-tab').forEach(t=>t.classList.remove('active'));this.classList.add('active')">${c}</button>`).join('')}
+          </div>
+
+          <!-- Destination grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-10">
+            ${DESTINATIONS.map(d => `
+            <div class="cursor-pointer group">
+              <img src="${d.imgs}" alt="${d.name}" class="w-full h-28 object-cover rounded-lg mb-2 group-hover:opacity-80 transition" loading="lazy" />
+              <p class="font-semibold text-sm">${d.name}</p>
+              <p class="text-xs text-gray-500">Vacation rentals</p>
+            </div>`).join('')}
+          </div>
+
+          <!-- Sitemap -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-gray-200 pt-8 mb-8">
+            <div>
+              <h4 class="font-bold text-sm mb-3">Support</h4>
+              <ul class="space-y-2 text-sm text-gray-600">
+                <li class="hover:underline cursor-pointer">Help Center</li>
+                <li class="hover:underline cursor-pointer">AirCover</li>
+                <li class="hover:underline cursor-pointer">Safety information</li>
+                <li class="hover:underline cursor-pointer">Cancellation options</li>
+                <li class="hover:underline cursor-pointer">Report a concern</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-sm mb-3">Hosting</h4>
+              <ul class="space-y-2 text-sm text-gray-600">
+                <li class="hover:underline cursor-pointer">Airbnb your home</li>
+                <li class="hover:underline cursor-pointer">AirCover for Hosts</li>
+                <li class="hover:underline cursor-pointer">Hosting resources</li>
+                <li class="hover:underline cursor-pointer">Community forum</li>
+                <li class="hover:underline cursor-pointer">Hosting responsibly</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-sm mb-3">Airbnb</h4>
+              <ul class="space-y-2 text-sm text-gray-600">
+                <li class="hover:underline cursor-pointer">Newsroom</li>
+                <li class="hover:underline cursor-pointer">New features</li>
+                <li class="hover:underline cursor-pointer">Careers</li>
+                <li class="hover:underline cursor-pointer">Investors</li>
+                <li class="hover:underline cursor-pointer">Gift cards</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bottom bar -->
+          <div class="border-t border-gray-200 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+            <div class="flex flex-wrap items-center gap-2">
+              <span>© 2026 Airbnb, Inc.</span>
+              <span>·</span>
+              <a class="hover:underline cursor-pointer">Terms</a>
+              <span>·</span>
+              <a class="hover:underline cursor-pointer">Sitemap</a>
+              <span>·</span>
+              <a class="hover:underline cursor-pointer">Privacy</a>
+              <span>·</span>
+              <a class="hover:underline cursor-pointer">Your Privacy Choices</a>
+            </div>
+            <div class="flex items-center gap-4">
+              <button class="flex items-center gap-1 font-semibold hover:underline cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                English (US)
+              </button>
+              <button class="flex items-center gap-1 font-semibold hover:underline cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                USD
+              </button>
+            </div>
+          </div>
+        </div>
+      </footer>`;
+    }
+
+    /* ── Lightbox ─────────────────────────────────────── */
+    function renderLightbox() {
+      const l = state.selectedListing;
+      if (!l) return '';
+      const idx = state.lightboxIndex;
+      return `
+      <div class="lightbox" onclick="closeLightbox(event)">
+        <button onclick="closeLightbox(event)" class="absolute top-5 left-5 text-white hover:text-gray-300 z-10">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+        <button onclick="event.stopPropagation();lightboxNav(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white w-10 h-10 rounded-full flex items-center justify-center shadow-lg z-10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <img src="${l.photos[idx]}" alt="Photo ${idx+1}" onclick="event.stopPropagation()" />
+        <button onclick="event.stopPropagation();lightboxNav(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white w-10 h-10 rounded-full flex items-center justify-center shadow-lg z-10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <div class="absolute bottom-6 text-white text-sm font-medium">${idx + 1} / ${l.photos.length}</div>
+      </div>`;
+    }
+
+    /* ── Confirmation Modal ───────────────────────────── */
+    function renderConfirmModal() {
+      const l = state.selectedListing;
+      const pricing = calcPricing(l);
+      return `
+      <div class="fixed inset-0 bg-black/50 z-[200] flex items-center justify-center p-4" onclick="state.showConfirmModal=false;render()">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 text-center" onclick="event.stopPropagation()">
+          <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h2 class="text-2xl font-bold mb-2">Reservation confirmed!</h2>
+          <p class="text-gray-500 mb-4">Your stay at <strong>${l.title}</strong> is booked.</p>
+          <div class="bg-gray-50 rounded-xl p-4 text-sm text-left mb-6 space-y-1">
+            <p><strong>Check-in:</strong> ${state.checkIn}</p>
+            <p><strong>Checkout:</strong> ${state.checkOut}</p>
+            <p><strong>Guests:</strong> ${state.guests}</p>
+            <p><strong>Total:</strong> ${fmt(pricing.total)}</p>
+          </div>
+          <button onclick="state.showConfirmModal=false;goHome()" class="w-full bg-gray-900 hover:bg-gray-800 text-white font-semibold py-3 rounded-lg transition">Done</button>
+        </div>
+      </div>`;
+    }
+
+    /* ── Actions ──────────────────────────────────────── */
+    function doSearch() {
+      state.searchWhere = document.getElementById('searchWhere')?.value || '';
+      const ci = document.getElementById('searchCheckIn')?.value;
+      const co = document.getElementById('searchCheckOut')?.value;
+      const g = document.getElementById('searchGuests')?.value;
+      if (ci) state.checkIn = ci;
+      if (co) state.checkOut = co;
+      if (g) state.guests = parseInt(g) || 2;
+      render();
+    }
+
+    function setCategory(key) { state.activeCategory = key; render(); }
+
+    function toggleExpand(city) {
+      state.expandedCities[city] = !state.expandedCities[city];
+      render();
+    }
+
+    function toggleWish(id) {
+      const l = LISTINGS.find(x => x.id === id);
+      if (l) l.favorite = !l.favorite;
+      render();
+    }
+
+    function openLightbox(idx) {
+      state.lightboxOpen = true;
+      state.lightboxIndex = idx;
+      render();
+    }
+
+    function closeLightbox(e) {
+      if (e) e.stopPropagation();
+      state.lightboxOpen = false;
+      render();
+    }
+
+    function lightboxNav(dir) {
+      const l = state.selectedListing;
+      if (!l) return;
+      state.lightboxIndex = (state.lightboxIndex + dir + l.photos.length) % l.photos.length;
+      render();
+    }
+
+    function doReserve() {
+      const ci = document.getElementById('detailCheckIn')?.value;
+      const co = document.getElementById('detailCheckOut')?.value;
+      const g = document.getElementById('detailGuests')?.value;
+      if (ci) state.checkIn = ci;
+      if (co) state.checkOut = co;
+      if (g) state.guests = parseInt(g) || 2;
+      goConfirm();
+    }
+
+    /* ── Events ───────────────────────────────────────── */
+    function attachEvents() {
+      const whereInput = document.getElementById('searchWhere');
+      if (whereInput) {
+        whereInput.addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
+      }
+    }
+
+    /* ── Init ─────────────────────────────────────────── */
+    state.checkIn = todayStr();
+    state.checkOut = futureStr(4);
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+/* Link — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.ds-link--sm {
+  font-size: var(--text-type-body-copy-12pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-12pt-semibold);
+  text-decoration: underline;
+}
+
+.ds-link--legal {
+  color: var(--color-info);
+  text-decoration: underline;
+}
+
+.ds-link:hover {
+  text-decoration: underline;
+}
+
+.ds-link:focus-visible {
+  outline: var(--border-width-thick) solid currentColor;
+  outline-offset: var(--border-width-thin);
+}
+
+.ds-link--disabled,
+.ds-link--disabled:hover {
+  color: var(--color-text-disabled);
+  text-decoration: none;
+  cursor: not-allowed;
+}
+
+.ds-link__external {
+  flex: none;
+}
+
+.ds-link__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

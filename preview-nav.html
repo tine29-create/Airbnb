@@ -1,0 +1,110 @@
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #ffffff;
+    padding: 40px 20px;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .ds-category-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    padding: 24px;
+  }
+
+  .ds-category-nav__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+
+  .ds-category-nav__item:hover {
+    opacity: 0.7;
+  }
+
+  .ds-category-nav__item:focus-visible {
+    outline: 2px solid #222222;
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+
+  .ds-category-nav__icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .ds-category-nav__icon {
+    width: 48px;
+    height: 48px;
+    display: block;
+  }
+
+  .ds-category-nav__label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #222222;
+    text-align: center;
+  }
+</style>
+
+<nav class="ds-category-nav" data-testid="ds-category-nav">
+  <button type="button" class="ds-category-nav__item" data-testid="ds-category-nav-all">
+    <div class="ds-category-nav__icon-wrapper">
+      <img src="/icons/type-all.svg" alt="" class="ds-category-nav__icon" width="48" height="48" />
+    </div>
+    <span class="ds-category-nav__label">All</span>
+  </button>
+
+  <button type="button" class="ds-category-nav__item" data-testid="ds-category-nav-homes">
+    <div class="ds-category-nav__icon-wrapper">
+      <img src="/icons/type-homes.svg" alt="" class="ds-category-nav__icon" width="48" height="48" />
+    </div>
+    <span class="ds-category-nav__label">Homes</span>
+  </button>
+
+  <button type="button" class="ds-category-nav__item" data-testid="ds-category-nav-hotels">
+    <div class="ds-category-nav__icon-wrapper">
+      <img src="/icons/type-hotels.svg" alt="" class="ds-category-nav__icon" width="48" height="48" />
+    </div>
+    <span class="ds-category-nav__label">Hotels</span>
+  </button>
+
+  <button type="button" class="ds-category-nav__item" data-testid="ds-category-nav-experiences">
+    <div class="ds-category-nav__icon-wrapper">
+      <img src="/icons/type-experiences.svg" alt="" class="ds-category-nav__icon" width="48" height="48" />
+    </div>
+    <span class="ds-category-nav__label">Experience</span>
+  </button>
+
+  <button type="button" class="ds-category-nav__item" data-testid="ds-category-nav-services">
+    <div class="ds-category-nav__icon-wrapper">
+      <img src="/icons/type-services.svg" alt="" class="ds-category-nav__icon" width="48" height="48" />
+    </div>
+    <span class="ds-category-nav__label">Services</span>
+  </button>
+</nav>

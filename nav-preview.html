@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigation Bar Preview</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding-top: 120px;
+    }
+    .nav-bar {
+      display: flex;
+      align-items: flex-start;
+      gap: 64px;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #222;
+      transition: opacity 0.15s ease;
+    }
+    .nav-item:hover {
+      opacity: 0.65;
+    }
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #F7F7F7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .icon-box img {
+      display: block;
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+    }
+    .nav-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: #222222;
+      text-align: center;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav-bar">
+    <a class="nav-item" href="#">
+      <div class="icon-box">
+        <img src="my-assets/icons/Type=All.svg" width="48" height="48" alt="All" />
+      </div>
+      <span class="nav-label">All</span>
+    </a>
+    <a class="nav-item" href="#">
+      <div class="icon-box">
+        <img src="my-assets/icons/Type=Homes.svg" width="48" height="48" alt="Homes" />
+      </div>
+      <span class="nav-label">Homes</span>
+    </a>
+    <a class="nav-item" href="#">
+      <div class="icon-box">
+        <img src="my-assets/icons/Type=Hotels.svg" width="48" height="48" alt="Hotels" />
+      </div>
+      <span class="nav-label">Hotels</span>
+    </a>
+    <a class="nav-item" href="#">
+      <div class="icon-box">
+        <img src="my-assets/icons/Type=Experiences.svg" width="48" height="48" alt="Experiences" />
+      </div>
+      <span class="nav-label">Experiences</span>
+    </a>
+    <a class="nav-item" href="#">
+      <div class="icon-box">
+        <img src="my-assets/icons/Type=Services.svg" width="48" height="48" alt="Services" />
+      </div>
+      <span class="nav-label">Services</span>
+    </a>
+  </nav>
+</body>
+</html>

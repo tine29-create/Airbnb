@@ -1,0 +1,111 @@
+/* Chip — semantic/layout tokens only. No primitives (G1). */
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--spacing) * 10);
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-bg);
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-text);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color var(--duration-fast) var(--ease-standard),
+              background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard),
+              transform var(--duration-fast) var(--ease-standard);
+}
+
+.ds-chip:hover {
+  border-color: var(--color-text);
+}
+
+.ds-chip:active {
+  transform: scale(0.9);
+}
+
+.ds-chip:focus-visible {
+  outline: var(--border-width-thin) solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.ds-chip[aria-pressed="true"] {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-chip:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+/* ── Map variant ── */
+
+/* Component-scoped tokens for values not in the global token system. */
+.ds-chip--map {
+  --_color-surface-viewed: var(--color-neutral-02);
+  --_radius-pill: calc(var(--spacing) * 10.75);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  height: auto;
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 2);
+  border: none;
+  border-radius: var(--_radius-pill);
+  background: var(--color-bg);
+  box-shadow: var(--shadow-elevation-03);
+  font-family: var(--font-type-body-copy-14pt-semibold);
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  font-variation-settings: "wdth" 100;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-text);
+  white-space: nowrap;
+  cursor: default;
+  user-select: none;
+  transition: background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard),
+              box-shadow var(--duration-fast) var(--ease-standard),
+              padding var(--duration-fast) var(--ease-standard);
+}
+
+.ds-chip--map:hover {
+  padding: calc(var(--spacing) * 1.75) calc(var(--spacing) * 2.5);
+}
+
+.ds-chip--map-pressed {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-chip--map-viewed {
+  background: var(--_color-surface-viewed);
+  border: var(--border-width-thin) solid var(--color-image-placeholder);
+}
+
+.ds-chip--map-favorited {
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-chip__label {
+  display: inline;
+}
+
+.ds-chip__heart {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}

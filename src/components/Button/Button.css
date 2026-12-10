@@ -1,0 +1,127 @@
+/* Button — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-button--primary {
+  background-image: var(--gradient-primary-buttons-5);
+  background-color: transparent;
+  color: var(--color-on-primary);
+}
+
+.ds-button--primary.ds-button--s {
+  background-image: var(--gradient-primary-buttons-6);
+}
+
+.ds-button--primary:hover:not(:disabled):not([aria-busy="true"]) {
+  background-image: var(--gradient-primary-buttons-1);
+}
+
+.ds-button--primary.ds-button--s:hover:not(:disabled):not([aria-busy="true"]) {
+  background-image: var(--gradient-primary-buttons-2);
+}
+
+.ds-button--primary:active:not(:disabled):not([aria-busy="true"]) {
+  background-image: var(--gradient-primary-buttons-3);
+}
+
+.ds-button--primary.ds-button--s:active:not(:disabled):not([aria-busy="true"]) {
+  background-image: var(--gradient-primary-buttons-4);
+}
+
+.ds-button--primary:disabled,
+.ds-button--primary[aria-busy="true"] {
+  background-image: none;
+  background-color: var(--color-border);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-button--secondary {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  border-color: transparent;
+}
+
+.ds-button--secondary:hover:not(:disabled):not([aria-busy="true"]) {
+  background: var(--color-text);
+}
+
+.ds-button--secondary:active:not(:disabled):not([aria-busy="true"]) {
+  background: var(--color-text);
+}
+
+.ds-button--secondary:disabled,
+.ds-button--secondary[aria-busy="true"] {
+  background: var(--color-border);
+  color: var(--color-on-primary);
+}
+
+.ds-button--outline {
+  background: transparent;
+  border-color: var(--color-border-strong);
+  color: var(--color-text);
+}
+
+.ds-button--tertiary {
+  background: transparent;
+  border-color: var(--color-text);
+  color: var(--color-text);
+  position: relative;
+  isolation: isolate;
+}
+
+.ds-button--tertiary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-text);
+  opacity: 0;
+  z-index: -1;
+  transition: opacity var(--duration-fast) var(--ease-standard);
+  pointer-events: none;
+}
+
+.ds-button--tertiary:hover:not(:disabled):not([aria-busy="true"])::before {
+  opacity: 0.05;
+}
+
+.ds-button--tertiary:active:not(:disabled):not([aria-busy="true"])::before {
+  opacity: 0.05;
+}
+
+.ds-button--tertiary:disabled,
+.ds-button--tertiary[aria-busy="true"] {
+  background: var(--color-border);
+  border-color: transparent;
+  color: var(--color-on-primary);
+}
+
+.ds-button--l { min-height: calc(var(--spacing) * 10); }
+.ds-button--m { min-height: calc(var(--spacing) * 8); }
+.ds-button--s { min-height: calc(var(--spacing) * 7); }
+
+.ds-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.ds-button:disabled,
+.ds-button[aria-disabled="true"] {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

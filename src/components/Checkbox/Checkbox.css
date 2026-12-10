@@ -1,0 +1,140 @@
+/* Checkbox — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  font-family: var(--font-sans);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}
+
+/* Sub Text=On → top-aligned; Sub Text=Off → center-aligned */
+.ds-checkbox--medium:has(.ds-checkbox__subtext) {
+  align-items: flex-start;
+}
+
+/* 네이티브 input은 접근성·폼 제출용으로만 쓰고, 시각은 커스텀 박스가 그린다. */
+.ds-checkbox__field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+/* 커스텀 비주얼 박스 — 24×24, 4px radius */
+.ds-checkbox__box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  background: var(--color-bg);
+  border: var(--border-width-thick) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+/* 체크 SVG — 기본 숨김, checked일 때 표시 */
+.ds-checkbox__check {
+  display: none;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+  color: var(--color-on-primary);
+}
+
+/* Checked: 검은 채움 + 흰 체크 */
+.ds-checkbox__field:checked ~ .ds-checkbox__box {
+  background: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.ds-checkbox__field:checked ~ .ds-checkbox__box .ds-checkbox__check {
+  display: block;
+}
+
+/* Hover: 테두리 진하게 */
+.ds-checkbox__field:hover ~ .ds-checkbox__box {
+  border-color: var(--color-text);
+}
+
+/* Focus: 4px 간격 → 2px 링, 8px radius (Figma 32×32 focus variant) */
+.ds-checkbox__field:focus-visible ~ .ds-checkbox__box {
+  border-color: var(--color-text);
+}
+
+.ds-checkbox__field:focus-visible ~ .ds-checkbox__box::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  border: var(--border-width-thick) solid var(--color-primary);
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+
+/* Text container — wraps label + optional sub-text */
+.ds-checkbox__text {
+  display: inline-flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  cursor: pointer;
+}
+
+/* Sub Text=On: text container needs top padding to align with box */
+.ds-checkbox--medium:has(.ds-checkbox__subtext) .ds-checkbox__text {
+  padding-top: calc(var(--spacing) * 0.5);
+}
+
+/* Size: Medium label — 16px */
+.ds-checkbox--medium .ds-checkbox__label {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Size: Small label — 12px */
+.ds-checkbox--small .ds-checkbox__label {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Sub-text — 14px, tertiary color */
+.ds-checkbox__subtext {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-tertiary);
+}
+
+/* Disabled */
+.ds-checkbox__field:disabled ~ .ds-checkbox__box {
+  border-color: var(--color-text-disabled);
+  background: var(--color-bg);
+}
+
+.ds-checkbox__field:disabled:checked ~ .ds-checkbox__box {
+  background: var(--color-text-disabled);
+  border-color: var(--color-text-disabled);
+}
+
+.ds-checkbox__field:disabled,
+.ds-checkbox__field:disabled ~ .ds-checkbox__text {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+/* 오류는 색만이 아니라 테두리 선으로도 구분된다. */
+.ds-checkbox--invalid .ds-checkbox__box {
+  border-color: var(--color-danger);
+}
+
+.ds-checkbox--invalid .ds-checkbox__label {
+  color: var(--color-danger);
+}

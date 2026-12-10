@@ -1,0 +1,1017 @@
+Currently selected nodes:
+- 3311:2771: Home 
+
+
+<frame id="3311:2771" name="Home " x="-106" y="402" width="1440" height="3304">
+  <frame id="3311:2772" name="Navigation" x="0" y="0" width="1440" height="80">
+    <instance id="3311:2773" name="Login" x="1111" y="21" width="249" height="38" />
+    <instance id="3311:2774" name="airbnb-logo" x="79" y="24" width="102" height="32" />
+  </frame>
+  <rounded-rectangle id="3313:4767" name="Rectangle 20" x="1" y="80" width="1440" height="374" />
+  <frame id="3313:4723" name="Frame 1" x="79" y="122" width="1281" height="284">
+    <text id="3313:4724" name="Find stays that feel like home — wherever the trip takes you." x="0" y="0" width="1280" height="66" />
+    <frame id="3313:4725" name="Tab group" x="0" y="98" width="1220" height="92">
+      <instance id="3313:4726" name="Service tab" x="0" y="-1" width="60" height="94" />
+      <instance id="3313:4727" name="Service tab" x="290" y="-1" width="60" height="94" />
+      <instance id="3313:4728" name="Service tab" x="580" y="-1" width="60" height="94" />
+      <instance id="3313:4729" name="Service tab" x="870" y="-1" width="60" height="94" />
+      <instance id="3313:4730" name="Service tab" x="1160" y="-0.5" width="60" height="93" />
+    </frame>
+    <instance id="3313:4731" name="Navigation" x="0" y="222" width="1280" height="62" />
+  </frame>
+  <frame id="3317:7454" name="Group 20" x="72" y="532" width="1282" height="461">
+    <frame id="3317:6910" name="Group 16" x="72" y="532" width="1282" height="461">
+      <frame id="3317:6719" name="Group 14" x="72" y="586" width="1278" height="407">
+        <frame id="3317:6541" name="Group 11" x="72" y="586" width="303" height="407">
+          <frame id="3317:6540" name="Group 10" x="72" y="888" width="249" height="105">
+            <frame id="3317:6506" name="Location / Dates" x="72" y="888" width="249" height="105">
+              <frame id="3317:6507" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6508" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6509" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6510" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6511" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6512" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6513" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6514" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6515" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6516" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6517" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6518" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6519" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3316:6155" name="Card" x="72" y="586" width="303" height="407" />
+          <frame id="3317:6505" name="Group 1" x="88" y="602" width="88" height="25">
+            <frame id="3316:6490" name="superhost / badge" x="88" y="602" width="88" height="25">
+              <text id="3316:6491" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3317:6542" name="Group 12" x="397" y="586" width="303" height="407">
+          <frame id="3317:6543" name="Group 10" x="397" y="888" width="249" height="105">
+            <frame id="3317:6544" name="Location / Dates" x="397" y="888" width="249" height="105">
+              <frame id="3317:6545" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6546" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6547" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6548" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6549" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6550" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6551" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6552" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6553" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6554" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6555" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6556" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6557" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3317:6558" name="Card" x="397" y="586" width="303" height="407" />
+          <frame id="3317:6559" name="Group 1" x="413" y="602" width="88" height="25">
+            <frame id="3317:6560" name="superhost / badge" x="413" y="602" width="88" height="25">
+              <text id="3317:6561" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3317:6578" name="Group 13" x="722" y="586" width="303" height="407">
+          <frame id="3317:6579" name="Group 10" x="722" y="888" width="249" height="105">
+            <frame id="3317:6580" name="Location / Dates" x="722" y="888" width="249" height="105">
+              <frame id="3317:6581" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6582" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6583" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6584" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6585" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6586" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6587" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6588" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6589" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6590" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6591" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6592" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6593" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3317:6594" name="Card" x="722" y="586" width="303" height="407" />
+          <frame id="3317:6595" name="Group 1" x="738" y="602" width="88" height="25">
+            <frame id="3317:6596" name="superhost / badge" x="738" y="602" width="88" height="25">
+              <text id="3317:6597" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3317:6696" name="Card" x="1047" y="586" width="303" height="387" />
+      </frame>
+      <instance id="3317:6757" name="Links" x="1249" y="535" width="101" height="21" />
+      <text id="3317:6774" name="Seoul" x="74" y="532" width="1280" height="26" />
+      <frame id="3317:6775" name="Group 15" x="72" y="586" width="1278" height="407">
+        <frame id="3317:6776" name="Group 11" x="72" y="586" width="303" height="407">
+          <frame id="3317:6777" name="Group 10" x="72" y="888" width="249" height="105">
+            <frame id="3317:6778" name="Location / Dates" x="72" y="888" width="249" height="105">
+              <frame id="3317:6779" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6780" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6781" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6782" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6783" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6784" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6785" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6786" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6787" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6788" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6789" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6790" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6791" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3317:6792" name="Card" x="72" y="586" width="303" height="407" />
+          <frame id="3317:6793" name="Group 1" x="88" y="602" width="88" height="25">
+            <frame id="3317:6794" name="superhost / badge" x="88" y="602" width="88" height="25">
+              <text id="3317:6795" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3317:6796" name="Group 12" x="397" y="586" width="303" height="407">
+          <frame id="3317:6797" name="Group 10" x="397" y="888" width="249" height="105">
+            <frame id="3317:6798" name="Location / Dates" x="397" y="888" width="249" height="105">
+              <frame id="3317:6799" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6800" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6801" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6802" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6803" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6804" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6805" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6806" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6807" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6808" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6809" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6810" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6811" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3317:6812" name="Card" x="397" y="586" width="303" height="407" />
+          <frame id="3317:6813" name="Group 1" x="413" y="602" width="88" height="25">
+            <frame id="3317:6814" name="superhost / badge" x="413" y="602" width="88" height="25">
+              <text id="3317:6815" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3317:6816" name="Group 13" x="722" y="586" width="303" height="407">
+          <frame id="3317:6817" name="Group 10" x="722" y="888" width="249" height="105">
+            <frame id="3317:6818" name="Location / Dates" x="722" y="888" width="249" height="105">
+              <frame id="3317:6819" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3317:6820" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3317:6821" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3317:6822" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3317:6823" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3317:6824" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3317:6825" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3317:6826" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3317:6827" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3317:6828" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3317:6829" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3317:6830" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3317:6831" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3317:6832" name="Card" x="722" y="586" width="303" height="407" />
+          <frame id="3317:6833" name="Group 1" x="738" y="602" width="88" height="25">
+            <frame id="3317:6834" name="superhost / badge" x="738" y="602" width="88" height="25">
+              <text id="3317:6835" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3317:6836" name="Card" x="1047" y="586" width="303" height="387" />
+      </frame>
+      <instance id="3317:6837" name="Links" x="1249" y="535" width="101" height="21" />
+    </frame>
+  </frame>
+  <frame id="3318:7457" name="Group 21" x="74" y="1047" width="1282" height="461">
+    <frame id="3318:7458" name="Group 16" x="74" y="1047" width="1282" height="461">
+      <frame id="3318:7459" name="Group 14" x="74" y="1101" width="1278" height="407">
+        <frame id="3318:7460" name="Group 11" x="74" y="1101" width="303" height="407">
+          <frame id="3318:7461" name="Group 10" x="74" y="1403" width="249" height="105">
+            <frame id="3318:7462" name="Location / Dates" x="74" y="1403" width="249" height="105">
+              <frame id="3318:7463" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7464" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7465" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7466" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7467" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7468" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7469" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7470" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7471" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7472" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7473" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7474" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7475" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7476" name="Card" x="74" y="1101" width="303" height="407" />
+          <frame id="3318:7477" name="Group 1" x="90" y="1117" width="88" height="25">
+            <frame id="3318:7478" name="superhost / badge" x="90" y="1117" width="88" height="25">
+              <text id="3318:7479" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7480" name="Group 12" x="399" y="1101" width="303" height="407">
+          <frame id="3318:7481" name="Group 10" x="399" y="1403" width="249" height="105">
+            <frame id="3318:7482" name="Location / Dates" x="399" y="1403" width="249" height="105">
+              <frame id="3318:7483" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7484" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7485" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7486" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7487" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7488" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7489" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7490" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7491" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7492" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7493" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7494" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7495" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7496" name="Card" x="399" y="1101" width="303" height="407" />
+          <frame id="3318:7497" name="Group 1" x="415" y="1117" width="88" height="25">
+            <frame id="3318:7498" name="superhost / badge" x="415" y="1117" width="88" height="25">
+              <text id="3318:7499" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7500" name="Group 13" x="724" y="1101" width="303" height="407">
+          <frame id="3318:7501" name="Group 10" x="724" y="1403" width="249" height="105">
+            <frame id="3318:7502" name="Location / Dates" x="724" y="1403" width="249" height="105">
+              <frame id="3318:7503" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7504" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7505" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7506" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7507" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7508" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7509" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7510" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7511" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7512" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7513" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7514" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7515" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7516" name="Card" x="724" y="1101" width="303" height="407" />
+          <frame id="3318:7517" name="Group 1" x="740" y="1117" width="88" height="25">
+            <frame id="3318:7518" name="superhost / badge" x="740" y="1117" width="88" height="25">
+              <text id="3318:7519" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3318:7520" name="Card" x="1049" y="1101" width="303" height="387" />
+      </frame>
+      <instance id="3318:7521" name="Links" x="1251" y="1050" width="101" height="21" />
+      <text id="3318:7522" name="Tokyo" x="76" y="1047" width="1280" height="26" />
+      <frame id="3318:7523" name="Group 15" x="74" y="1101" width="1278" height="407">
+        <frame id="3318:7524" name="Group 11" x="74" y="1101" width="303" height="407">
+          <frame id="3318:7525" name="Group 10" x="74" y="1403" width="249" height="105">
+            <frame id="3318:7526" name="Location / Dates" x="74" y="1403" width="249" height="105">
+              <frame id="3318:7527" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7528" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7529" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7530" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7531" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7532" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7533" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7534" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7535" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7536" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7537" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7538" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7539" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7540" name="Card" x="74" y="1101" width="303" height="407" />
+          <frame id="3318:7541" name="Group 1" x="90" y="1117" width="88" height="25">
+            <frame id="3318:7542" name="superhost / badge" x="90" y="1117" width="88" height="25">
+              <text id="3318:7543" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7544" name="Group 12" x="399" y="1101" width="303" height="407">
+          <frame id="3318:7545" name="Group 10" x="399" y="1403" width="249" height="105">
+            <frame id="3318:7546" name="Location / Dates" x="399" y="1403" width="249" height="105">
+              <frame id="3318:7547" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7548" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7549" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7550" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7551" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7552" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7553" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7554" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7555" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7556" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7557" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7558" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7559" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7560" name="Card" x="399" y="1101" width="303" height="407" />
+          <frame id="3318:7561" name="Group 1" x="415" y="1117" width="88" height="25">
+            <frame id="3318:7562" name="superhost / badge" x="415" y="1117" width="88" height="25">
+              <text id="3318:7563" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7564" name="Group 13" x="724" y="1101" width="303" height="407">
+          <frame id="3318:7565" name="Group 10" x="724" y="1403" width="249" height="105">
+            <frame id="3318:7566" name="Location / Dates" x="724" y="1403" width="249" height="105">
+              <frame id="3318:7567" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7568" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7569" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7570" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7571" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7572" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7573" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7574" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7575" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7576" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7577" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7578" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7579" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7580" name="Card" x="724" y="1101" width="303" height="407" />
+          <frame id="3318:7581" name="Group 1" x="740" y="1117" width="88" height="25">
+            <frame id="3318:7582" name="superhost / badge" x="740" y="1117" width="88" height="25">
+              <text id="3318:7583" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3318:7584" name="Card" x="1049" y="1101" width="303" height="387" />
+      </frame>
+      <instance id="3318:7585" name="Links" x="1251" y="1050" width="101" height="21" />
+    </frame>
+  </frame>
+  <frame id="3318:7729" name="Group 22" x="72" y="1562" width="1282" height="461">
+    <frame id="3318:7730" name="Group 16" x="72" y="1562" width="1282" height="461">
+      <frame id="3318:7731" name="Group 14" x="72" y="1616" width="1278" height="407">
+        <frame id="3318:7732" name="Group 11" x="72" y="1616" width="303" height="407">
+          <frame id="3318:7733" name="Group 10" x="72" y="1918" width="249" height="105">
+            <frame id="3318:7734" name="Location / Dates" x="72" y="1918" width="249" height="105">
+              <frame id="3318:7735" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7736" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7737" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7738" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7739" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7740" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7741" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7742" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7743" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7744" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7745" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7746" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7747" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7748" name="Card" x="72" y="1616" width="303" height="407" />
+          <frame id="3318:7749" name="Group 1" x="88" y="1632" width="88" height="25">
+            <frame id="3318:7750" name="superhost / badge" x="88" y="1632" width="88" height="25">
+              <text id="3318:7751" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7752" name="Group 12" x="397" y="1616" width="303" height="407">
+          <frame id="3318:7753" name="Group 10" x="397" y="1918" width="249" height="105">
+            <frame id="3318:7754" name="Location / Dates" x="397" y="1918" width="249" height="105">
+              <frame id="3318:7755" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7756" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7757" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7758" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7759" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7760" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7761" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7762" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7763" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7764" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7765" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7766" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7767" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7768" name="Card" x="397" y="1616" width="303" height="407" />
+          <frame id="3318:7769" name="Group 1" x="413" y="1632" width="88" height="25">
+            <frame id="3318:7770" name="superhost / badge" x="413" y="1632" width="88" height="25">
+              <text id="3318:7771" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7772" name="Group 13" x="722" y="1616" width="303" height="407">
+          <frame id="3318:7773" name="Group 10" x="722" y="1918" width="249" height="105">
+            <frame id="3318:7774" name="Location / Dates" x="722" y="1918" width="249" height="105">
+              <frame id="3318:7775" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7776" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7777" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7778" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7779" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7780" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7781" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7782" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7783" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7784" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7785" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7786" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7787" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7788" name="Card" x="722" y="1616" width="303" height="407" />
+          <frame id="3318:7789" name="Group 1" x="738" y="1632" width="88" height="25">
+            <frame id="3318:7790" name="superhost / badge" x="738" y="1632" width="88" height="25">
+              <text id="3318:7791" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3318:7792" name="Card" x="1047" y="1616" width="303" height="387" />
+      </frame>
+      <instance id="3318:7793" name="Links" x="1249" y="1565" width="101" height="21" />
+      <text id="3318:7794" name="Hong Kong" x="74" y="1562" width="1280" height="26" />
+      <frame id="3318:7795" name="Group 15" x="72" y="1616" width="1278" height="407">
+        <frame id="3318:7796" name="Group 11" x="72" y="1616" width="303" height="407">
+          <frame id="3318:7797" name="Group 10" x="72" y="1918" width="249" height="105">
+            <frame id="3318:7798" name="Location / Dates" x="72" y="1918" width="249" height="105">
+              <frame id="3318:7799" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7800" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7801" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7802" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7803" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7804" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7805" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7806" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7807" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7808" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7809" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7810" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7811" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7812" name="Card" x="72" y="1616" width="303" height="407" />
+          <frame id="3318:7813" name="Group 1" x="88" y="1632" width="88" height="25">
+            <frame id="3318:7814" name="superhost / badge" x="88" y="1632" width="88" height="25">
+              <text id="3318:7815" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7816" name="Group 12" x="397" y="1616" width="303" height="407">
+          <frame id="3318:7817" name="Group 10" x="397" y="1918" width="249" height="105">
+            <frame id="3318:7818" name="Location / Dates" x="397" y="1918" width="249" height="105">
+              <frame id="3318:7819" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7820" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7821" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7822" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7823" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7824" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7825" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7826" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7827" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7828" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7829" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7830" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7831" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7832" name="Card" x="397" y="1616" width="303" height="407" />
+          <frame id="3318:7833" name="Group 1" x="413" y="1632" width="88" height="25">
+            <frame id="3318:7834" name="superhost / badge" x="413" y="1632" width="88" height="25">
+              <text id="3318:7835" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3318:7836" name="Group 13" x="722" y="1616" width="303" height="407">
+          <frame id="3318:7837" name="Group 10" x="722" y="1918" width="249" height="105">
+            <frame id="3318:7838" name="Location / Dates" x="722" y="1918" width="249" height="105">
+              <frame id="3318:7839" name="Info" x="0" y="0" width="249" height="80">
+                <text id="3318:7840" name="line 1" x="0" y="0" width="204" height="17" />
+                <text id="3318:7841" name="line 3" x="0" y="21" width="249" height="17" />
+                <text id="3318:7842" name="line 4" x="0" y="42" width="81" height="17" />
+                <text id="3318:7843" name="dates" x="0" y="63" width="77" height="17" />
+              </frame>
+              <frame id="3318:7844" name="price" x="0" y="88" width="193" height="17">
+                <frame id="3318:7845" name="Frame 42" x="0" y="0" width="37" height="17">
+                  <frame id="3318:7846" name="Group 9" x="0" y="0" width="37" height="17">
+                    <text id="3318:7847" name="$289" x="0" y="0" width="37" height="17" />
+                    <line id="3318:7848" name="Line 16" x="0" y="9" width="37" height="0" />
+                  </frame>
+                </frame>
+                <text id="3318:7849" name="$289 night" x="41" y="0" width="75" height="17" />
+                <ellipse id="3318:7850" name="Ellipse 16" x="120" y="7.5" width="2" height="2" />
+                <text id="3318:7851" name="$120 total" x="126" y="0" width="67" height="17" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="3318:7852" name="Card" x="722" y="1616" width="303" height="407" />
+          <frame id="3318:7853" name="Group 1" x="738" y="1632" width="88" height="25">
+            <frame id="3318:7854" name="superhost / badge" x="738" y="1632" width="88" height="25">
+              <text id="3318:7855" name="Superhost" x="8" y="4" width="72" height="17" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="3318:7856" name="Card" x="1047" y="1616" width="303" height="387" />
+      </frame>
+      <instance id="3318:7857" name="Links" x="1249" y="1565" width="101" height="21" />
+    </frame>
+  </frame>
+  <frame id="3317:7182" name="Group 18" x="0" y="2204" width="1440" height="1100">
+    <frame id="3316:5618" name="footer area" x="0" y="2204" width="1440" height="1100">
+      <frame id="3316:5619" name="Container:margin" x="0" y="0" width="1440" height="359">
+        <frame id="3316:5620" name="Container" x="0" y="0" width="1440" height="359">
+          <frame id="3316:5621" name="Heading 2" x="48" y="48" width="1344" height="26">
+            <text id="3316:5622" name="Inspiration for future getaways" x="0" y="0" width="286" height="26" />
+          </frame>
+          <frame id="3316:5623" name="Container" x="48" y="74" width="1416" height="237">
+            <frame id="3316:5624" name="Container" x="0" y="8" width="1416" height="41">
+              <frame id="3316:5625" name="Container:margin" x="0" y="0" width="1416" height="40">
+                <frame id="3316:5626" name="Container" x="-18" y="0" width="1452" height="40">
+                  <frame id="3316:5627" name="Tab List" x="18" y="0" width="1416" height="40">
+                    <frame id="3316:5628" name="Tab:margin" x="0" y="0" width="67" height="40">
+                      <frame id="3316:5629" name="Tab" x="-16" y="11" width="80" height="18">
+                        <text id="3316:5630" name="Popular" x="16" y="0" width="48" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5631" name="Tab:margin" x="67" y="0" width="117" height="40">
+                      <frame id="3316:5632" name="Tab" x="0" y="11" width="117" height="18">
+                        <text id="3316:5633" name="Arts &amp; culture" x="16" y="0" width="85" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5634" name="Tab:margin" x="184" y="0" width="72" height="40">
+                      <frame id="3316:5635" name="Tab" x="0" y="11" width="72" height="18">
+                        <text id="3316:5636" name="Beach" x="16" y="0" width="40" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5637" name="Tab:margin" x="256" y="0" width="98" height="40">
+                      <frame id="3316:5638" name="Tab" x="0" y="11" width="98" height="18">
+                        <text id="3316:5639" name="Mountains" x="16" y="0" width="66" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5640" name="Tab:margin" x="354" y="0" width="91" height="40">
+                      <frame id="3316:5641" name="Tab" x="0" y="11" width="91" height="18">
+                        <text id="3316:5642" name="Outdoors" x="16" y="0" width="59" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5643" name="Tab:margin" x="445" y="0" width="110" height="40">
+                      <frame id="3316:5644" name="Tab" x="0" y="11" width="110" height="18">
+                        <text id="3316:5645" name="Things to do" x="16" y="0" width="78" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5646" name="Tab:margin" x="555" y="0" width="177" height="40">
+                      <frame id="3316:5647" name="Tab" x="0" y="11" width="177" height="18">
+                        <text id="3316:5648" name="Travel tips &amp; inspiration" x="16" y="0" width="145" height="18" />
+                      </frame>
+                    </frame>
+                    <frame id="3316:5649" name="Tab:margin" x="732" y="0" width="202" height="40">
+                      <frame id="3316:5650" name="Tab" x="0" y="11" width="202" height="18">
+                        <text id="3316:5651" name="Airbnb-friendly apartments" x="16" y="0" width="170" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3316:5652" name="Container" x="18" y="37" width="65" height="3" />
+                </frame>
+              </frame>
+              <frame id="3316:5653" name="Container" x="0" y="40" width="1416" height="1" />
+            </frame>
+            <frame id="3316:5654" name="Tab Panel" x="0" y="49" width="1416" height="188">
+              <frame id="3316:5655" name="List" x="0" y="32" width="1416" height="156">
+                <frame id="3316:5656" name="List Item" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3316:5657" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5658" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5659" name="Washington" x="0" y="0" width="78" height="18" />
+                    </frame>
+                    <frame id="3316:5660" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5661" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5662" name="List Item" x="237.3280029296875" y="0" width="229.33599853515625" height="36">
+                  <frame id="3316:5663" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5664" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5665" name="West Palm Beach" x="0" y="0" width="112" height="18" />
+                    </frame>
+                    <frame id="3316:5666" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5667" name="Cottage rentals" x="0" y="0" width="100" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5668" name="List Item" x="474.66400146484375" y="0" width="229.3280029296875" height="36">
+                  <frame id="3316:5669" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5670" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5671" name="Savannah" x="0" y="0" width="65" height="18" />
+                    </frame>
+                    <frame id="3316:5672" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5673" name="Villa rentals" x="0" y="0" width="75" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5674" name="List Item" x="711.9920043945312" y="0" width="229.33599853515625" height="36">
+                  <frame id="3316:5675" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5676" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5677" name="Manhattan" x="0" y="0" width="71" height="18" />
+                    </frame>
+                    <frame id="3316:5678" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5679" name="Vacation rentals" x="0" y="0" width="104" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5680" name="List Item" x="949.3280029296875" y="0" width="229.33599853515625" height="36">
+                  <frame id="3316:5681" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5682" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5683" name="Kansas City" x="0" y="0" width="78" height="18" />
+                    </frame>
+                    <frame id="3316:5684" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5685" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5686" name="List Item" x="1186.6640625" y="0" width="229.3280029296875" height="36">
+                  <frame id="3316:5687" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5688" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5689" name="Destin" x="0" y="0" width="44" height="18" />
+                    </frame>
+                    <frame id="3316:5690" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5691" name="House rentals" x="0" y="0" width="90" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5692" name="List Item" x="0" y="60" width="229.3280029296875" height="36">
+                  <frame id="3316:5693" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5694" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5695" name="Amsterdam" x="0" y="0" width="76" height="18" />
+                    </frame>
+                    <frame id="3316:5696" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5697" name="Cabin rentals" x="0" y="0" width="86" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5698" name="List Item" x="237.3280029296875" y="60" width="229.33599853515625" height="36">
+                  <frame id="3316:5699" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5700" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5701" name="St. Petersburg" x="0" y="0" width="93" height="18" />
+                    </frame>
+                    <frame id="3316:5702" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5703" name="Vacation rentals" x="0" y="0" width="104" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5704" name="List Item" x="474.66400146484375" y="60" width="229.3280029296875" height="36">
+                  <frame id="3316:5705" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5706" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5707" name="Las Vegas" x="0" y="0" width="68" height="18" />
+                    </frame>
+                    <frame id="3316:5708" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5709" name="House rentals" x="0" y="0" width="90" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5710" name="List Item" x="711.9920043945312" y="60" width="229.33599853515625" height="36">
+                  <frame id="3316:5711" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5712" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5713" name="Cartagena" x="0" y="0" width="70" height="18" />
+                    </frame>
+                    <frame id="3316:5714" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5715" name="Villa rentals" x="0" y="0" width="75" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5716" name="List Item" x="949.3280029296875" y="60" width="229.33599853515625" height="36">
+                  <frame id="3316:5717" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5718" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5719" name="Milan" x="0" y="0" width="37" height="18" />
+                    </frame>
+                    <frame id="3316:5720" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5721" name="Condo rentals" x="0" y="0" width="91" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5722" name="List Item" x="1186.6640625" y="60" width="229.3280029296875" height="36">
+                  <frame id="3316:5723" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5724" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5725" name="Pocono Mountains" x="0" y="0" width="120" height="18" />
+                    </frame>
+                    <frame id="3316:5726" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5727" name="Monthly Rentals" x="0" y="0" width="104" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5728" name="List Item" x="0" y="120" width="229.3280029296875" height="36">
+                  <frame id="3316:5729" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5730" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5731" name="Sacramento" x="0" y="0" width="79" height="18" />
+                    </frame>
+                    <frame id="3316:5732" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5733" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5734" name="List Item" x="237.3280029296875" y="120" width="229.33599853515625" height="36">
+                  <frame id="3316:5735" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5736" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5737" name="Jersey City" x="0" y="0" width="74" height="18" />
+                    </frame>
+                    <frame id="3316:5738" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5739" name="House rentals" x="0" y="0" width="90" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5740" name="List Item" x="474.66400146484375" y="120" width="229.3280029296875" height="36">
+                  <frame id="3316:5741" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                    <frame id="3316:5742" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                      <text id="3316:5743" name="Broken Bow" x="0" y="0" width="78" height="18" />
+                    </frame>
+                    <frame id="3316:5744" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                      <text id="3316:5745" name="Cottage rentals" x="0" y="0" width="100" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5746" name="List Item" x="711.9920043945312" y="120" width="229.33599853515625" height="36">
+                  <frame id="3316:5747" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5748" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5749" name="Osaka" x="0" y="0" width="43" height="18" />
+                    </frame>
+                    <frame id="3316:5750" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5751" name="House rentals" x="0" y="0" width="90" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5752" name="List Item" x="949.3280029296875" y="120" width="229.33599853515625" height="36">
+                  <frame id="3316:5753" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                    <frame id="3316:5754" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                      <text id="3316:5755" name="Sarasota" x="0" y="0" width="59" height="18" />
+                    </frame>
+                    <frame id="3316:5756" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                      <text id="3316:5757" name="House rentals" x="0" y="0" width="90" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5758" name="List Item" x="1186.6640625" y="120" width="229.3280029296875" height="36">
+                  <frame id="3316:5759" name="Button" x="0" y="0" width="87" height="18">
+                    <frame id="3316:5760" name="Text" x="0" y="0" width="71" height="18">
+                      <text id="3316:5761" name="Show more" x="0" y="0" width="71" height="18" />
+                    </frame>
+                    <frame id="3316:5762" name="Container" x="75" y="3" width="12" height="12" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3316:5764" name="Footer" x="0" y="359" width="1440" height="741">
+        <frame id="3316:5765" name="Container" x="0" y="0" width="1440" height="661">
+          <frame id="3316:5766" name="Container" x="48" y="0" width="1344" height="582">
+            <frame id="3316:5767" name="Section" x="0" y="48" width="461.31201171875" height="486.2030029296875">
+              <frame id="3316:5768" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+                <text id="3316:5769" name="Support" x="0" y="0" width="51" height="18" />
+              </frame>
+              <frame id="3316:5770" name="List:margin" x="0" y="18" width="461.31201171875" height="288">
+                <frame id="3316:5771" name="List" x="0" y="16" width="461.31201171875" height="272">
+                  <frame id="3316:5772" name="List Item" x="0" y="0" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5773" name="Help Center" x="0" y="0" width="78" height="18" />
+                  </frame>
+                  <frame id="3316:5774" name="List Item" x="0" y="36.015602111816406" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5775" name="Get help with a safety issue" x="0" y="0" width="178" height="18" />
+                  </frame>
+                  <frame id="3316:5776" name="List Item" x="0" y="72.03120422363281" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5777" name="AirCover" x="0" y="0" width="56" height="18" />
+                  </frame>
+                  <frame id="3316:5778" name="List Item" x="0" y="108.04680633544922" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5779" name="Travel insurance" x="0" y="0" width="106" height="18" />
+                  </frame>
+                  <frame id="3316:5780" name="List Item" x="0" y="144.06240844726562" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5781" name="Anti-discrimination" x="0" y="0" width="123" height="18" />
+                  </frame>
+                  <frame id="3316:5782" name="List Item" x="0" y="180.0780029296875" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5783" name="Disability support" x="0" y="0" width="114" height="18" />
+                  </frame>
+                  <frame id="3316:5784" name="List Item" x="0" y="216.09359741210938" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5785" name="Cancellation options" x="0" y="0" width="132" height="18" />
+                  </frame>
+                  <frame id="3316:5786" name="List Item" x="0" y="252.10919189453125" width="461.3280029296875" height="20.015600204467773">
+                    <text id="3316:5787" name="Report neighborhood concern" x="0" y="0" width="195" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3316:5788" name="Section" x="477.31201171875" y="48" width="461.31201171875" height="486.2030029296875">
+              <frame id="3316:5789" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+                <text id="3316:5790" name="Hosting" x="0" y="0" width="49" height="18" />
+              </frame>
+              <frame id="3316:5791" name="List:margin" x="0" y="18" width="461.31201171875" height="468">
+                <frame id="3316:5792" name="List" x="0" y="16" width="461.31201171875" height="452">
+                  <frame id="3316:5793" name="List Item" x="0" y="0" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5794" name="Airbnb your home" x="0" y="0" width="116" height="18" />
+                  </frame>
+                  <frame id="3316:5795" name="List Item" x="0" y="36.015602111816406" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5796" name="Airbnb your hotel" x="0" y="0" width="112" height="18" />
+                  </frame>
+                  <frame id="3316:5797" name="List Item" x="0" y="72.03120422363281" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5798" name="Airbnb your experience" x="0" y="0" width="150" height="18" />
+                  </frame>
+                  <frame id="3316:5799" name="List Item" x="0" y="108.04680633544922" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5800" name="Airbnb your service" x="0" y="0" width="126" height="18" />
+                  </frame>
+                  <frame id="3316:5801" name="List Item" x="0" y="144.06240844726562" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5802" name="AirCover for Hosts" x="0" y="0" width="119" height="18" />
+                  </frame>
+                  <frame id="3316:5803" name="List Item" x="0" y="180.0780029296875" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5804" name="Earnings Protection" x="0" y="0" width="127" height="18" />
+                  </frame>
+                  <frame id="3316:5805" name="List Item" x="0" y="216.09359741210938" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5806" name="Hosting resources" x="0" y="0" width="118" height="18" />
+                  </frame>
+                  <frame id="3316:5807" name="List Item" x="0" y="252.10919189453125" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5808" name="Community Center" x="0" y="0" width="122" height="18" />
+                  </frame>
+                  <frame id="3316:5809" name="List Item" x="0" y="288.1247863769531" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5810" name="Hosting responsibly" x="0" y="0" width="129" height="18" />
+                  </frame>
+                  <frame id="3316:5811" name="List Item" x="0" y="324.140380859375" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5812" name="Airbnb-friendly apartments" x="0" y="0" width="176" height="18" />
+                  </frame>
+                  <frame id="3316:5813" name="List Item" x="0" y="360.1559753417969" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5814" name="Join a free hosting class" x="0" y="0" width="157" height="18" />
+                  </frame>
+                  <frame id="3316:5815" name="List Item" x="0" y="396.17156982421875" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5816" name="Find a co‑host" x="0" y="0" width="94" height="18" />
+                  </frame>
+                  <frame id="3316:5817" name="List Item" x="0" y="432.1871643066406" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5818" name="Refer a host" x="0" y="0" width="78" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3316:5819" name="Section" x="954.6240234375" y="48" width="461.31201171875" height="486.2030029296875">
+              <frame id="3316:5820" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+                <text id="3316:5821" name="Airbnb" x="0" y="0" width="42" height="18" />
+              </frame>
+              <frame id="3316:5822" name="List:margin" x="0" y="18" width="461.31201171875" height="216">
+                <frame id="3316:5823" name="List" x="0" y="16" width="461.31201171875" height="200">
+                  <frame id="3316:5824" name="List Item" x="0" y="0" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5825" name="2026 Summer Release" x="0" y="0" width="147" height="18" />
+                  </frame>
+                  <frame id="3316:5826" name="List Item" x="0" y="36.015602111816406" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5827" name="Newsroom" x="0" y="0" width="70" height="18" />
+                  </frame>
+                  <frame id="3316:5828" name="List Item" x="0" y="72.03120422363281" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5829" name="Careers" x="0" y="0" width="51" height="18" />
+                  </frame>
+                  <frame id="3316:5830" name="List Item" x="0" y="108.04680633544922" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5831" name="Investors" x="0" y="0" width="59" height="18" />
+                  </frame>
+                  <frame id="3316:5832" name="List Item" x="0" y="144.06240844726562" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5833" name="Gift cards" x="0" y="0" width="64" height="18" />
+                  </frame>
+                  <frame id="3316:5834" name="List Item" x="0" y="180.0780029296875" width="461.33599853515625" height="20.015600204467773">
+                    <text id="3316:5835" name="Airbnb.org emergency stays" x="0" y="0" width="182" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3316:5836" name="Container" x="48" y="582" width="1344" height="79">
+            <frame id="3316:5837" name="Section" x="0" y="25" width="1344" height="30">
+              <frame id="3316:5838" name="Container" x="0" y="5" width="435" height="20">
+                <frame id="3316:5839" name="Container" x="-4" y="-4" width="443" height="28">
+                  <frame id="3316:5840" name="Container" x="3.90234375" y="4.8125" width="123" height="18">
+                    <text id="3316:5841" name="© 2026 Airbnb, Inc." x="-0.13671875" y="-1" width="128" height="18" />
+                  </frame>
+                  <text id="3316:5842" name="·" x="135.0390625" y="3.8125" width="5" height="18" />
+                  <frame id="3316:5843" name="List Item" x="146.22265625" y="4.8125" width="66" height="18">
+                    <text id="3316:5844" name="Privacy" x="0.16796875" y="-1" width="48" height="18" />
+                    <text id="3316:5845" name="·" x="54.48046875" y="-1" width="5" height="18" />
+                  </frame>
+                  <frame id="3316:5846" name="List Item" x="212.22265625" y="4.8125" width="59" height="18">
+                    <text id="3316:5847" name="Terms" x="-0.16796875" y="-1" width="40" height="18" />
+                    <text id="3316:5848" name="·" x="47.81640625" y="-1" width="5" height="18" />
+                  </frame>
+                  <frame id="3316:5849" name="List Item" x="271.3125" y="5" width="168" height="19">
+                    <text id="3316:5850" name="Your Privacy Choices" x="0.078125" y="-1.1875" width="137" height="18" />
+                    <frame id="3316:5851" name="Text" x="141.921875" y="1.1875" width="26" height="18">
+                      <frame id="3316:5852" name="Icon" x="0" y="2" width="26" height="12" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3316:5858" name="Container" x="1054" y="0" width="290" height="30">
+                <frame id="3316:5859" name="Container:margin" x="0" y="0" width="182" height="30">
+                  <frame id="3316:5860" name="Container" x="-8" y="0" width="190" height="30">
+                    <frame id="3316:5861" name="Text:margin" x="0" y="0" width="121" height="30">
+                      <frame id="3316:5862" name="Button - Choose a language" x="0" y="0" width="117" height="30">
+                        <frame id="3316:5863" name="Text" x="8" y="6" width="101" height="18">
+                          <frame id="3316:5864" name="Container" x="0" y="1" width="16" height="16" />
+                          <text id="3316:5866" name="English (US)" x="24" y="0" width="77" height="18" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="3316:5867" name="Button - Choose a currency" x="121" y="0" width="69" height="30">
+                      <frame id="3316:5868" name="Text" x="8" y="6" width="52" height="18">
+                        <frame id="3316:5869" name="Text" x="0" y="0" width="13" height="18">
+                          <text id="3316:5870" name="₩" x="0" y="0" width="13" height="18" />
+                        </frame>
+                        <frame id="3316:5871" name="Text" x="21" y="0" width="31" height="18">
+                          <text id="3316:5872" name="KRW" x="0" y="0" width="31" height="18" />
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3316:5873" name="Container" x="182" y="0" width="108" height="30">
+                  <frame id="3316:5874" name="List" x="4" y="7" width="104" height="16">
+                    <frame id="3316:5875" name="List Item:margin" x="8" y="0" width="20" height="16">
+                      <frame id="3316:5876" name="Link - Navigate to Facebook" x="0" y="0" width="16" height="16">
+                        <frame id="3316:5877" name="Text" x="0" y="0" width="16" height="16">
+                          <frame id="3316:5878" name="Container" x="0" y="0" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="3316:5880" name="List Item:margin" x="48" y="0" width="20" height="16">
+                      <frame id="3316:5881" name="Link - Navigate to Twitter" x="0" y="0" width="16" height="16">
+                        <frame id="3316:5882" name="Text" x="0" y="0" width="16" height="16">
+                          <frame id="3316:5883" name="Container" x="0" y="0" width="16" height="16" />
+                        </frame>
+                      </frame>
+                    </frame>
+                    <frame id="3316:5885" name="Link - Navigate to Instagram" x="88" y="0" width="16" height="16">
+                      <frame id="3316:5886" name="Text" x="0" y="0" width="16" height="16">
+                        <frame id="3316:5887" name="Container" x="0" y="0" width="16" height="16" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

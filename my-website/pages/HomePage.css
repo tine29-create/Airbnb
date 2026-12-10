@@ -1,0 +1,152 @@
+.page-Home {
+  background: var(--color-primary);
+}
+
+.page-Home__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 80px;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-surface-viewed);
+}
+
+.page-Home__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.page-Home__logo-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.page-Home__brand-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.page-Home__controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.page-Home__host-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.page-Home__globe svg {
+  width: 18px;
+  height: 18px;
+}
+
+.page-Home__profile-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 42px;
+  padding: 6px 8px 6px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 9999px;
+  background: var(--color-bg);
+  cursor: pointer;
+}
+
+.page-Home__profile-pill:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18);
+}
+
+.page-Home__hamburger {
+  display: block;
+  flex-shrink: 0;
+}
+
+.page-Home__avatar {
+  display: block;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.page-Home__hero {
+  position: relative;
+}
+
+.page-Home__category-nav {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+  padding: 16px 0;
+}
+
+.page-Home__category-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.75;
+  transition: opacity 0.15s ease;
+}
+
+.page-Home__category-btn:hover,
+.page-Home__category-btn[data-active="true"] {
+  opacity: 1;
+}
+
+.page-Home__category-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #F7F7F7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.page-Home__category-icon img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+}
+
+.page-Home__category-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.page-Home__hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 374px;
+  background: #F6475F;
+  border-radius: 2px;
+  z-index: 0;
+}
+
+.page-Home__hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.page-Home__search-pill {
+  max-width: 850px;
+  margin: 24px auto 0;
+}

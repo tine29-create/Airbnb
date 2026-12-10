@@ -1,0 +1,128 @@
+/* SelectInput — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-selectinput {
+  display: inline-flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  width: 100%;
+}
+
+.ds-selectinput__label {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  color: var(--color-text-secondary);
+  margin-bottom: calc(var(--spacing) * 1);
+}
+
+.ds-selectinput__field {
+  position: relative;
+}
+
+.ds-selectinput__trigger {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 4);
+  width: 100%;
+  min-height: calc(var(--spacing) * 13);
+  padding: calc(var(--spacing) * 4) calc(var(--spacing) * 3);
+  border: var(--border-width-thin) solid var(--color-image-placeholder);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-selectinput__trigger:focus-visible {
+  border-color: var(--color-text);
+  outline: 1px solid var(--color-text);
+}
+
+.ds-selectinput__trigger:disabled {
+  color: var(--color-text-disabled);
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  cursor: not-allowed;
+}
+
+.ds-selectinput__placeholder {
+  flex: 1;
+  color: var(--color-text);
+}
+
+.ds-selectinput__value {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+.ds-selectinput__icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  color: var(--color-image-placeholder);
+}
+
+.ds-selectinput__chevron {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--color-text);
+}
+
+.ds-selectinput__loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-selectinput__list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + var(--spacing));
+  left: 0;
+  right: 0;
+  max-height: calc(var(--spacing) * 60);
+  overflow-y: auto;
+  margin: 0;
+  padding: calc(var(--spacing) * 1);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-lg);
+  list-style: none;
+}
+
+.ds-selectinput__option {
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-body-1);
+  cursor: pointer;
+}
+
+.ds-selectinput__option[data-active] {
+  background: var(--color-surface);
+}
+
+.ds-selectinput__option[aria-selected="true"] {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.ds-selectinput__option[aria-disabled="true"] {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-selectinput__trigger {
+    transition: none;
+  }
+}

@@ -1,0 +1,64 @@
+/* PropertyType — semantic/layout tokens only. No primitives (G1). */
+.ds-property-type {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 10);
+  width: calc(var(--spacing) * 41.5);
+  padding: calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-corner-medium);
+  background: var(--color-bg);
+  font-family: var(--font-type-body-copy-16pt-semibold);
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  font-variation-settings: "wdth" 100;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-text);
+  cursor: pointer;
+  user-select: none;
+  text-align: left;
+  transition: border-color var(--duration-fast) var(--ease-standard),
+              background var(--duration-fast) var(--ease-standard),
+              transform var(--duration-fast) var(--ease-standard);
+}
+
+.ds-property-type:hover {
+  border-color: var(--color-text);
+}
+
+.ds-property-type:active {
+  border-color: var(--color-text);
+  transform: scale(0.97);
+}
+
+.ds-property-type:focus-visible {
+  outline: var(--border-width-thin) solid var(--color-text);
+  outline-offset: calc(var(--spacing) * 1);
+  border-color: var(--color-text);
+}
+
+.ds-property-type[aria-pressed="true"] {
+  background: var(--color-surface-raised);
+  border-color: var(--color-text);
+}
+
+.ds-property-type:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.ds-property-type__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 7.5);
+  color: var(--color-text);
+}
+
+.ds-property-type__label {
+  display: block;
+  white-space: nowrap;
+}

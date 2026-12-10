@@ -1,0 +1,670 @@
+Currently selected nodes:
+- 3311:3538: Booking
+
+
+<frame id="3311:3538" name="Booking" x="3359" y="402" width="1440" height="2234">
+  <frame id="3311:3539" name="Navigation" x="0" y="0" width="1440" height="80">
+    <instance id="3311:3540" name="Login" x="1111" y="21" width="249" height="38" />
+    <instance id="3311:3541" name="Logo" x="80" y="21" width="102" height="32" />
+  </frame>
+  <frame id="3311:3542" name="footer area" x="0" y="1134" width="1440" height="1100">
+    <frame id="3311:3543" name="Container:margin" x="0" y="0" width="1440" height="359">
+      <frame id="3311:3544" name="Container" x="0" y="0" width="1440" height="359">
+        <frame id="3311:3545" name="Heading 2" x="48" y="48" width="1344" height="26">
+          <text id="3311:3546" name="Inspiration for future getaways" x="0" y="0" width="286" height="26" />
+        </frame>
+        <frame id="3311:3547" name="Container" x="48" y="74" width="1416" height="237">
+          <frame id="3311:3548" name="Container" x="0" y="8" width="1416" height="41">
+            <frame id="3311:3549" name="Container:margin" x="0" y="0" width="1416" height="40">
+              <frame id="3311:3550" name="Container" x="-18" y="0" width="1452" height="40">
+                <frame id="3311:3551" name="Tab List" x="18" y="0" width="1416" height="40">
+                  <frame id="3311:3552" name="Tab:margin" x="0" y="0" width="67" height="40">
+                    <frame id="3311:3553" name="Tab" x="-16" y="11" width="80" height="18">
+                      <text id="3311:3554" name="Popular" x="16" y="0" width="48" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3555" name="Tab:margin" x="67" y="0" width="117" height="40">
+                    <frame id="3311:3556" name="Tab" x="0" y="11" width="117" height="18">
+                      <text id="3311:3557" name="Arts &amp; culture" x="16" y="0" width="85" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3558" name="Tab:margin" x="184" y="0" width="72" height="40">
+                    <frame id="3311:3559" name="Tab" x="0" y="11" width="72" height="18">
+                      <text id="3311:3560" name="Beach" x="16" y="0" width="40" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3561" name="Tab:margin" x="256" y="0" width="98" height="40">
+                    <frame id="3311:3562" name="Tab" x="0" y="11" width="98" height="18">
+                      <text id="3311:3563" name="Mountains" x="16" y="0" width="66" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3564" name="Tab:margin" x="354" y="0" width="91" height="40">
+                    <frame id="3311:3565" name="Tab" x="0" y="11" width="91" height="18">
+                      <text id="3311:3566" name="Outdoors" x="16" y="0" width="59" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3567" name="Tab:margin" x="445" y="0" width="110" height="40">
+                    <frame id="3311:3568" name="Tab" x="0" y="11" width="110" height="18">
+                      <text id="3311:3569" name="Things to do" x="16" y="0" width="78" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3570" name="Tab:margin" x="555" y="0" width="177" height="40">
+                    <frame id="3311:3571" name="Tab" x="0" y="11" width="177" height="18">
+                      <text id="3311:3572" name="Travel tips &amp; inspiration" x="16" y="0" width="145" height="18" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3573" name="Tab:margin" x="732" y="0" width="202" height="40">
+                    <frame id="3311:3574" name="Tab" x="0" y="11" width="202" height="18">
+                      <text id="3311:3575" name="Airbnb-friendly apartments" x="16" y="0" width="170" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="3311:3576" name="Container" x="18" y="37" width="65" height="3" />
+              </frame>
+            </frame>
+            <frame id="3311:3577" name="Container" x="0" y="40" width="1416" height="1" />
+          </frame>
+          <frame id="3311:3578" name="Tab Panel" x="0" y="49" width="1416" height="188">
+            <frame id="3311:3579" name="List" x="0" y="32" width="1416" height="156">
+              <frame id="3311:3580" name="List Item" x="0" y="0" width="229.3280029296875" height="36">
+                <frame id="3311:3581" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3582" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3583" name="Washington" x="0" y="0" width="78" height="18" />
+                  </frame>
+                  <frame id="3311:3584" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3585" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3586" name="List Item" x="237.3280029296875" y="0" width="229.33599853515625" height="36">
+                <frame id="3311:3587" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3588" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3589" name="West Palm Beach" x="0" y="0" width="112" height="18" />
+                  </frame>
+                  <frame id="3311:3590" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3591" name="Cottage rentals" x="0" y="0" width="100" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3592" name="List Item" x="474.66400146484375" y="0" width="229.3280029296875" height="36">
+                <frame id="3311:3593" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3594" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3595" name="Savannah" x="0" y="0" width="65" height="18" />
+                  </frame>
+                  <frame id="3311:3596" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3597" name="Villa rentals" x="0" y="0" width="75" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3598" name="List Item" x="711.9920043945312" y="0" width="229.33599853515625" height="36">
+                <frame id="3311:3599" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3600" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3601" name="Manhattan" x="0" y="0" width="71" height="18" />
+                  </frame>
+                  <frame id="3311:3602" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3603" name="Vacation rentals" x="0" y="0" width="104" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3604" name="List Item" x="949.3280029296875" y="0" width="229.33599853515625" height="36">
+                <frame id="3311:3605" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3606" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3607" name="Kansas City" x="0" y="0" width="78" height="18" />
+                  </frame>
+                  <frame id="3311:3608" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3609" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3610" name="List Item" x="1186.6640625" y="0" width="229.3280029296875" height="36">
+                <frame id="3311:3611" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3612" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3613" name="Destin" x="0" y="0" width="44" height="18" />
+                  </frame>
+                  <frame id="3311:3614" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3615" name="House rentals" x="0" y="0" width="90" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3616" name="List Item" x="0" y="60" width="229.3280029296875" height="36">
+                <frame id="3311:3617" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3618" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3619" name="Amsterdam" x="0" y="0" width="76" height="18" />
+                  </frame>
+                  <frame id="3311:3620" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3621" name="Cabin rentals" x="0" y="0" width="86" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3622" name="List Item" x="237.3280029296875" y="60" width="229.33599853515625" height="36">
+                <frame id="3311:3623" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3624" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3625" name="St. Petersburg" x="0" y="0" width="93" height="18" />
+                  </frame>
+                  <frame id="3311:3626" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3627" name="Vacation rentals" x="0" y="0" width="104" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3628" name="List Item" x="474.66400146484375" y="60" width="229.3280029296875" height="36">
+                <frame id="3311:3629" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3630" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3631" name="Las Vegas" x="0" y="0" width="68" height="18" />
+                  </frame>
+                  <frame id="3311:3632" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3633" name="House rentals" x="0" y="0" width="90" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3634" name="List Item" x="711.9920043945312" y="60" width="229.33599853515625" height="36">
+                <frame id="3311:3635" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3636" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3637" name="Cartagena" x="0" y="0" width="70" height="18" />
+                  </frame>
+                  <frame id="3311:3638" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3639" name="Villa rentals" x="0" y="0" width="75" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3640" name="List Item" x="949.3280029296875" y="60" width="229.33599853515625" height="36">
+                <frame id="3311:3641" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3642" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3643" name="Milan" x="0" y="0" width="37" height="18" />
+                  </frame>
+                  <frame id="3311:3644" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3645" name="Condo rentals" x="0" y="0" width="91" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3646" name="List Item" x="1186.6640625" y="60" width="229.3280029296875" height="36">
+                <frame id="3311:3647" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3648" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3649" name="Pocono Mountains" x="0" y="0" width="120" height="18" />
+                  </frame>
+                  <frame id="3311:3650" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3651" name="Monthly Rentals" x="0" y="0" width="104" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3652" name="List Item" x="0" y="120" width="229.3280029296875" height="36">
+                <frame id="3311:3653" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3654" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3655" name="Sacramento" x="0" y="0" width="79" height="18" />
+                  </frame>
+                  <frame id="3311:3656" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3657" name="Apartment rentals" x="0" y="0" width="117" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3658" name="List Item" x="237.3280029296875" y="120" width="229.33599853515625" height="36">
+                <frame id="3311:3659" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3660" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3661" name="Jersey City" x="0" y="0" width="74" height="18" />
+                  </frame>
+                  <frame id="3311:3662" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3663" name="House rentals" x="0" y="0" width="90" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3664" name="List Item" x="474.66400146484375" y="120" width="229.3280029296875" height="36">
+                <frame id="3311:3665" name="Link" x="0" y="0" width="229.3280029296875" height="36">
+                  <frame id="3311:3666" name="Text" x="0" y="0" width="229.3280029296875" height="18">
+                    <text id="3311:3667" name="Broken Bow" x="0" y="0" width="78" height="18" />
+                  </frame>
+                  <frame id="3311:3668" name="Text" x="0" y="18" width="229.3280029296875" height="18">
+                    <text id="3311:3669" name="Cottage rentals" x="0" y="0" width="100" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3670" name="List Item" x="711.9920043945312" y="120" width="229.33599853515625" height="36">
+                <frame id="3311:3671" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3672" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3673" name="Osaka" x="0" y="0" width="43" height="18" />
+                  </frame>
+                  <frame id="3311:3674" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3675" name="House rentals" x="0" y="0" width="90" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3676" name="List Item" x="949.3280029296875" y="120" width="229.33599853515625" height="36">
+                <frame id="3311:3677" name="Link" x="0" y="0" width="229.33599853515625" height="36">
+                  <frame id="3311:3678" name="Text" x="0" y="0" width="229.33599853515625" height="18">
+                    <text id="3311:3679" name="Sarasota" x="0" y="0" width="59" height="18" />
+                  </frame>
+                  <frame id="3311:3680" name="Text" x="0" y="18" width="229.33599853515625" height="18">
+                    <text id="3311:3681" name="House rentals" x="0" y="0" width="90" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3682" name="List Item" x="1186.6640625" y="120" width="229.3280029296875" height="36">
+                <frame id="3311:3683" name="Button" x="0" y="0" width="87" height="18">
+                  <frame id="3311:3684" name="Text" x="0" y="0" width="71" height="18">
+                    <text id="3311:3685" name="Show more" x="0" y="0" width="71" height="18" />
+                  </frame>
+                  <frame id="3311:3686" name="Container" x="75" y="3" width="12" height="12" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="3311:3688" name="Footer" x="0" y="359" width="1440" height="741">
+      <frame id="3311:3689" name="Container" x="0" y="0" width="1440" height="661">
+        <frame id="3311:3690" name="Container" x="48" y="0" width="1344" height="582">
+          <frame id="3311:3691" name="Section" x="0" y="48" width="461.31201171875" height="486.2030029296875">
+            <frame id="3311:3692" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+              <text id="3311:3693" name="Support" x="0" y="0" width="51" height="18" />
+            </frame>
+            <frame id="3311:3694" name="List:margin" x="0" y="18" width="461.31201171875" height="288">
+              <frame id="3311:3695" name="List" x="0" y="16" width="461.31201171875" height="272">
+                <frame id="3311:3696" name="List Item" x="0" y="0" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3697" name="Help Center" x="0" y="0" width="78" height="18" />
+                </frame>
+                <frame id="3311:3698" name="List Item" x="0" y="36.015602111816406" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3699" name="Get help with a safety issue" x="0" y="0" width="178" height="18" />
+                </frame>
+                <frame id="3311:3700" name="List Item" x="0" y="72.03120422363281" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3701" name="AirCover" x="0" y="0" width="56" height="18" />
+                </frame>
+                <frame id="3311:3702" name="List Item" x="0" y="108.04680633544922" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3703" name="Travel insurance" x="0" y="0" width="106" height="18" />
+                </frame>
+                <frame id="3311:3704" name="List Item" x="0" y="144.06240844726562" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3705" name="Anti-discrimination" x="0" y="0" width="123" height="18" />
+                </frame>
+                <frame id="3311:3706" name="List Item" x="0" y="180.0780029296875" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3707" name="Disability support" x="0" y="0" width="114" height="18" />
+                </frame>
+                <frame id="3311:3708" name="List Item" x="0" y="216.09359741210938" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3709" name="Cancellation options" x="0" y="0" width="132" height="18" />
+                </frame>
+                <frame id="3311:3710" name="List Item" x="0" y="252.10919189453125" width="461.3280029296875" height="20.015600204467773">
+                  <text id="3311:3711" name="Report neighborhood concern" x="0" y="0" width="195" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3311:3712" name="Section" x="477.31201171875" y="48" width="461.31201171875" height="486.2030029296875">
+            <frame id="3311:3713" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+              <text id="3311:3714" name="Hosting" x="0" y="0" width="49" height="18" />
+            </frame>
+            <frame id="3311:3715" name="List:margin" x="0" y="18" width="461.31201171875" height="468">
+              <frame id="3311:3716" name="List" x="0" y="16" width="461.31201171875" height="452">
+                <frame id="3311:3717" name="List Item" x="0" y="0" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3718" name="Airbnb your home" x="0" y="0" width="116" height="18" />
+                </frame>
+                <frame id="3311:3719" name="List Item" x="0" y="36.015602111816406" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3720" name="Airbnb your hotel" x="0" y="0" width="112" height="18" />
+                </frame>
+                <frame id="3311:3721" name="List Item" x="0" y="72.03120422363281" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3722" name="Airbnb your experience" x="0" y="0" width="150" height="18" />
+                </frame>
+                <frame id="3311:3723" name="List Item" x="0" y="108.04680633544922" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3724" name="Airbnb your service" x="0" y="0" width="126" height="18" />
+                </frame>
+                <frame id="3311:3725" name="List Item" x="0" y="144.06240844726562" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3726" name="AirCover for Hosts" x="0" y="0" width="119" height="18" />
+                </frame>
+                <frame id="3311:3727" name="List Item" x="0" y="180.0780029296875" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3728" name="Earnings Protection" x="0" y="0" width="127" height="18" />
+                </frame>
+                <frame id="3311:3729" name="List Item" x="0" y="216.09359741210938" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3730" name="Hosting resources" x="0" y="0" width="118" height="18" />
+                </frame>
+                <frame id="3311:3731" name="List Item" x="0" y="252.10919189453125" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3732" name="Community Center" x="0" y="0" width="122" height="18" />
+                </frame>
+                <frame id="3311:3733" name="List Item" x="0" y="288.1247863769531" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3734" name="Hosting responsibly" x="0" y="0" width="129" height="18" />
+                </frame>
+                <frame id="3311:3735" name="List Item" x="0" y="324.140380859375" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3736" name="Airbnb-friendly apartments" x="0" y="0" width="176" height="18" />
+                </frame>
+                <frame id="3311:3737" name="List Item" x="0" y="360.1559753417969" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3738" name="Join a free hosting class" x="0" y="0" width="157" height="18" />
+                </frame>
+                <frame id="3311:3739" name="List Item" x="0" y="396.17156982421875" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3740" name="Find a co‑host" x="0" y="0" width="94" height="18" />
+                </frame>
+                <frame id="3311:3741" name="List Item" x="0" y="432.1871643066406" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3742" name="Refer a host" x="0" y="0" width="78" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3311:3743" name="Section" x="954.6240234375" y="48" width="461.31201171875" height="486.2030029296875">
+            <frame id="3311:3744" name="Heading 3" x="0" y="0" width="461.31201171875" height="18">
+              <text id="3311:3745" name="Airbnb" x="0" y="0" width="42" height="18" />
+            </frame>
+            <frame id="3311:3746" name="List:margin" x="0" y="18" width="461.31201171875" height="216">
+              <frame id="3311:3747" name="List" x="0" y="16" width="461.31201171875" height="200">
+                <frame id="3311:3748" name="List Item" x="0" y="0" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3749" name="2026 Summer Release" x="0" y="0" width="147" height="18" />
+                </frame>
+                <frame id="3311:3750" name="List Item" x="0" y="36.015602111816406" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3751" name="Newsroom" x="0" y="0" width="70" height="18" />
+                </frame>
+                <frame id="3311:3752" name="List Item" x="0" y="72.03120422363281" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3753" name="Careers" x="0" y="0" width="51" height="18" />
+                </frame>
+                <frame id="3311:3754" name="List Item" x="0" y="108.04680633544922" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3755" name="Investors" x="0" y="0" width="59" height="18" />
+                </frame>
+                <frame id="3311:3756" name="List Item" x="0" y="144.06240844726562" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3757" name="Gift cards" x="0" y="0" width="64" height="18" />
+                </frame>
+                <frame id="3311:3758" name="List Item" x="0" y="180.0780029296875" width="461.33599853515625" height="20.015600204467773">
+                  <text id="3311:3759" name="Airbnb.org emergency stays" x="0" y="0" width="182" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3311:3760" name="Container" x="48" y="582" width="1344" height="79">
+          <frame id="3311:3761" name="Section" x="0" y="25" width="1344" height="30">
+            <frame id="3311:3762" name="Container" x="0" y="5" width="435" height="20">
+              <frame id="3311:3763" name="Container" x="-4" y="-4" width="443" height="28">
+                <frame id="3311:3764" name="Container" x="3.90234375" y="4.8125" width="123" height="18">
+                  <text id="3311:3765" name="© 2026 Airbnb, Inc." x="-0.13671875" y="-1" width="128" height="18" />
+                </frame>
+                <text id="3311:3766" name="·" x="135.0390625" y="3.8125" width="5" height="18" />
+                <frame id="3311:3767" name="List Item" x="146.22265625" y="4.8125" width="66" height="18">
+                  <text id="3311:3768" name="Privacy" x="0.16796875" y="-1" width="48" height="18" />
+                  <text id="3311:3769" name="·" x="54.48046875" y="-1" width="5" height="18" />
+                </frame>
+                <frame id="3311:3770" name="List Item" x="212.22265625" y="4.8125" width="59" height="18">
+                  <text id="3311:3771" name="Terms" x="-0.16796875" y="-1" width="40" height="18" />
+                  <text id="3311:3772" name="·" x="47.81640625" y="-1" width="5" height="18" />
+                </frame>
+                <frame id="3311:3773" name="List Item" x="271.3125" y="5" width="168" height="19">
+                  <text id="3311:3774" name="Your Privacy Choices" x="0.078125" y="-1.1875" width="137" height="18" />
+                  <frame id="3311:3775" name="Text" x="141.921875" y="1.1875" width="26" height="18">
+                    <frame id="3311:3776" name="Icon" x="0" y="2" width="26" height="12" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3311:3782" name="Container" x="1054" y="0" width="290" height="30">
+              <frame id="3311:3783" name="Container:margin" x="0" y="0" width="182" height="30">
+                <frame id="3311:3784" name="Container" x="-8" y="0" width="190" height="30">
+                  <frame id="3311:3785" name="Text:margin" x="0" y="0" width="121" height="30">
+                    <frame id="3311:3786" name="Button - Choose a language" x="0" y="0" width="117" height="30">
+                      <frame id="3311:3787" name="Text" x="8" y="6" width="101" height="18">
+                        <frame id="3311:3788" name="Container" x="0" y="1" width="16" height="16" />
+                        <text id="3311:3790" name="English (US)" x="24" y="0" width="77" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3311:3791" name="Button - Choose a currency" x="121" y="0" width="69" height="30">
+                    <frame id="3311:3792" name="Text" x="8" y="6" width="52" height="18">
+                      <frame id="3311:3793" name="Text" x="0" y="0" width="13" height="18">
+                        <text id="3311:3794" name="₩" x="0" y="0" width="13" height="18" />
+                      </frame>
+                      <frame id="3311:3795" name="Text" x="21" y="0" width="31" height="18">
+                        <text id="3311:3796" name="KRW" x="0" y="0" width="31" height="18" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3797" name="Container" x="182" y="0" width="108" height="30">
+                <frame id="3311:3798" name="List" x="4" y="7" width="104" height="16">
+                  <frame id="3311:3799" name="List Item:margin" x="8" y="0" width="20" height="16">
+                    <frame id="3311:3800" name="Link - Navigate to Facebook" x="0" y="0" width="16" height="16">
+                      <frame id="3311:3801" name="Text" x="0" y="0" width="16" height="16">
+                        <frame id="3311:3802" name="Container" x="0" y="0" width="16" height="16" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3311:3804" name="List Item:margin" x="48" y="0" width="20" height="16">
+                    <frame id="3311:3805" name="Link - Navigate to Twitter" x="0" y="0" width="16" height="16">
+                      <frame id="3311:3806" name="Text" x="0" y="0" width="16" height="16">
+                        <frame id="3311:3807" name="Container" x="0" y="0" width="16" height="16" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3311:3809" name="Link - Navigate to Instagram" x="88" y="0" width="16" height="16">
+                    <frame id="3311:3810" name="Text" x="0" y="0" width="16" height="16">
+                      <frame id="3311:3811" name="Container" x="0" y="0" width="16" height="16" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="3311:3813" name="Section" x="215" y="117" width="1010" height="747">
+    <frame id="3311:3814" name="Container:margin" x="0" y="32" width="0.00009999999747378752" height="651">
+      <frame id="3311:3815" name="Text" x="-68" y="0" width="44" height="44" />
+      <frame id="3311:3816" name="Text" x="-54" y="14" width="16" height="16">
+        <frame id="3311:3817" name="Container" x="0" y="0" width="16" height="16" />
+      </frame>
+    </frame>
+    <frame id="3311:3820" name="Container" x="0" y="32" width="1010" height="651">
+      <frame id="3311:3821" name="Heading 1" x="0" y="0" width="1010" height="36">
+        <text id="3311:3822" name="Confirm and pay" x="0" y="0" width="226" height="36" />
+      </frame>
+      <frame id="3311:3823" name="Container" x="0" y="36" width="1010" height="615">
+        <frame id="3311:3824" name="Container" x="0" y="24" width="540" height="591">
+          <frame id="3311:3825" name="Container" x="0" y="0" width="540" height="361">
+            <frame id="3311:3826" name="Heading 2" x="24" y="24" width="492" height="24">
+              <text id="3311:3827" name="1. Choose when to pay" x="0" y="0" width="185" height="24" />
+            </frame>
+            <frame id="3311:3828" name="Container" x="24" y="48" width="492" height="225">
+              <frame id="3311:3829" name="Container" x="0" y="16" width="492" height="209">
+                <frame id="3311:3830" name="Container" x="0" y="0" width="492" height="208">
+                  <frame id="3311:3831" name="Container" x="0" y="0" width="492" height="40">
+                    <frame id="3311:3832" name="Label" x="0" y="0" width="492" height="24">
+                      <frame id="3311:3833" name="Container" x="0" y="0" width="452" height="24">
+                        <frame id="3311:3834" name="Container" x="0" y="0" width="452" height="20">
+                          <text id="3311:3835" name="Pay £340.91 now" x="0" y="0" width="125" height="20" />
+                        </frame>
+                        <frame id="3311:3836" name="Container:margin" x="0" y="20" width="452" height="4.000100135803223" />
+                      </frame>
+                      <instance id="3311:3837" name="Radio Button" x="468" y="0" width="24" height="24" />
+                    </frame>
+                  </frame>
+                  <frame id="3311:3838" name="Container" x="0" y="40" width="492" height="1" />
+                  <frame id="3311:3839" name="Container" x="0" y="41" width="492" height="74">
+                    <frame id="3311:3840" name="Label" x="0" y="16" width="492" height="42">
+                      <frame id="3311:3841" name="Container" x="0" y="0" width="452" height="42">
+                        <frame id="3311:3842" name="Container" x="0" y="0" width="452" height="20">
+                          <text id="3311:3843" name="Pay £0 now" x="0" y="0" width="85" height="20" />
+                        </frame>
+                        <frame id="3311:3844" name="Container:margin" x="0" y="20" width="452" height="22">
+                          <frame id="3311:3845" name="Container" x="0" y="4" width="452" height="18">
+                            <text id="3311:3846" name="£340.91 charged on 13 Jan 2027. No extra fees." x="0" y="-1" width="309" height="18" />
+                            <frame id="3311:3847" name="Button - Learn more about Pay Less Up Front" x="312" y="0" width="62.0625" height="18">
+                              <text id="3311:3848" name="More info" x="0" y="-1" width="59" height="18" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="3311:3849" name="Container" x="468" y="0" width="24" height="42">
+                        <instance id="3311:3850" name="Radio Button" x="0" y="0" width="24" height="24" />
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3311:3851" name="Container" x="0" y="115" width="492" height="1" />
+                  <frame id="3311:3852" name="Container" x="0" y="116" width="492" height="92">
+                    <frame id="3311:3853" name="Label" x="0" y="16" width="492" height="60">
+                      <frame id="3311:3854" name="Container" x="0" y="0" width="452" height="60">
+                        <frame id="3311:3855" name="Container" x="0" y="0" width="452" height="20">
+                          <text id="3311:3856" name="Pay in 3 payments with Klarna" x="0" y="0" width="217" height="20" />
+                        </frame>
+                        <frame id="3311:3857" name="Container:margin" x="0" y="20" width="452" height="40">
+                          <frame id="3311:3858" name="Container" x="0" y="4" width="452" height="36">
+                            <text id="3311:3859" name="3 payments of £113.63 each (0% APR). 18+, T&amp;C appl" x="0" y="-1" width="452" height="36" />
+                            <frame id="3311:3860" name="Button - Learn more about Pay Less Up Front" x="63.296875" y="18" width="62.0625" height="18">
+                              <text id="3311:3861" name="More info" x="0" y="-1" width="59" height="18" />
+                            </frame>
+                          </frame>
+                        </frame>
+                      </frame>
+                      <frame id="3311:3862" name="Container" x="468" y="0" width="24" height="60">
+                        <instance id="3311:3863" name="Radio Button" x="0" y="0" width="24" height="24" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3311:3864" name="Container" x="24" y="273" width="492" height="64">
+              <instance id="3311:3865" name="Secondary Buttons" x="414" y="16" width="78" height="48" />
+            </frame>
+          </frame>
+          <frame id="3311:3866" name="Container" x="0" y="385" width="540" height="74">
+            <frame id="3311:3867" name="Heading 2" x="25" y="25" width="490" height="24">
+              <text id="3311:3868" name="2. Add a payment method" x="0" y="0" width="213" height="24" />
+            </frame>
+          </frame>
+          <frame id="3311:3869" name="Container" x="0" y="483" width="540" height="74">
+            <frame id="3311:3870" name="Heading 2" x="25" y="25" width="490" height="24">
+              <text id="3311:3871" name="3. Review your reservation" x="0" y="0" width="218" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3311:3872" name="Container" x="620" y="24" width="390" height="591">
+          <frame id="3311:3873" name="Container" x="0" y="0" width="390" height="519">
+            <frame id="3311:3874" name="Container" x="25" y="25" width="340" height="103">
+              <frame id="3311:3875" name="Container:margin" x="0" y="0" width="119" height="103">
+                <frame id="3311:3876" name="Container" x="0" y="0" width="103" height="103">
+                  <frame id="3311:3877" name="Image" x="0" y="0" width="103" height="103" />
+                </frame>
+              </frame>
+              <frame id="3311:3878" name="Container" x="119" y="30.5" width="221" height="42">
+                <frame id="3311:3879" name="Heading 2" x="0" y="0" width="221" height="24">
+                  <text id="3311:3880" name="STAY 2572" x="0" y="0" width="93" height="24" />
+                </frame>
+                <frame id="3311:3881" name="Container:margin" x="0" y="24" width="221" height="18">
+                  <frame id="3311:3882" name="Container" x="0" y="2" width="221" height="16">
+                    <frame id="3311:3883" name="Text" x="0" y="0" width="91" height="16">
+                      <frame id="3311:3884" name="Text" x="0" y="2" width="12" height="12">
+                        <frame id="3311:3885" name="Container" x="0" y="0" width="12" height="12" />
+                      </frame>
+                      <frame id="3311:3887" name="Text" x="12" y="0" width="63" height="16">
+                        <text id="3311:3888" name="4.98 (487)" x="4" y="0" width="59" height="16" />
+                      </frame>
+                    </frame>
+                    <frame id="3311:3889" name="Container" x="91" y="0" width="100" height="16">
+                      <frame id="3311:3890" name="Container" x="0" y="2" width="16" height="12">
+                        <frame id="3311:3891" name="Container" x="0" y="0" width="12" height="12" />
+                      </frame>
+                      <frame id="3311:3893" name="Container" x="16" y="0" width="84" height="16">
+                        <text id="3311:3894" name="Guest favourite" x="0" y="0" width="84" height="16" />
+                      </frame>
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3311:3895" name="Container" x="25" y="144" width="340" height="40">
+              <frame id="3311:3896" name="Container" x="0" y="0" width="340" height="18">
+                <text id="3311:3897" name="Free cancellation" x="0" y="0" width="116" height="18" />
+              </frame>
+              <frame id="3311:3898" name="Container:margin" x="0" y="18" width="340" height="22">
+                <frame id="3311:3899" name="Container" x="0" y="4" width="340" height="18">
+                  <text id="3311:3900" name="Cancel before 21 January for a full refund." x="0" y="-1" width="271" height="18" />
+                  <frame id="3311:3901" name="Button" x="270.796875" y="0" width="64.71875" height="18">
+                    <text id="3311:3902" name="Full policy" x="0" y="-1" width="62" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="3311:3903" name="Container" x="25" y="200" width="340" height="1" />
+            <frame id="3311:3904" name="Container" x="25" y="217" width="340" height="44">
+              <frame id="3311:3905" name="Container" x="264.0625" y="0" width="75.9375" height="32">
+                <frame id="3311:3906" name="Button" x="0" y="0" width="75.9375" height="32">
+                  <frame id="3311:3907" name="Text" x="16" y="8" width="43.9375" height="16">
+                    <text id="3311:3908" name="Change" x="1" y="-1" width="43" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3909" name="Container" x="0" y="0" width="340" height="44">
+                <frame id="3311:3910" name="Container" x="0" y="0" width="340" height="18">
+                  <text id="3311:3911" name="Dates" x="0" y="0" width="40" height="18" />
+                </frame>
+                <frame id="3311:3912" name="Container" x="0" y="18" width="340" height="26">
+                  <text id="3311:3913" name="22–24 Jan 2027" x="0" y="8" width="106" height="18" />
+                </frame>
+              </frame>
+              <frame id="3311:3914" name="Button" x="264.0625" y="0" width="75.9375" height="32">
+                <text id="3311:3915" name="Change" x="17" y="7" width="43" height="16" />
+              </frame>
+            </frame>
+            <frame id="3311:3916" name="Container" x="25" y="277" width="340" height="1" />
+            <frame id="3311:3917" name="Container" x="25" y="294" width="340" height="44">
+              <frame id="3311:3918" name="Container" x="264.0625" y="0" width="75.9375" height="32">
+                <frame id="3311:3919" name="Button" x="0" y="0" width="75.9375" height="32">
+                  <frame id="3311:3920" name="Text" x="16" y="8" width="43.9375" height="16">
+                    <text id="3311:3921" name="Change" x="1" y="-1" width="43" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="3311:3922" name="Container" x="0" y="0" width="340" height="44">
+                <frame id="3311:3923" name="Container" x="0" y="0" width="340" height="18">
+                  <text id="3311:3924" name="Guests" x="0" y="0" width="48" height="18" />
+                </frame>
+                <frame id="3311:3925" name="Container" x="0" y="18" width="340" height="26">
+                  <text id="3311:3926" name="1 adult" x="0" y="8" width="43" height="18" />
+                </frame>
+              </frame>
+              <frame id="3311:3927" name="Button" x="264.0625" y="0" width="75.9375" height="32">
+                <text id="3311:3928" name="Change" x="17" y="7" width="43" height="16" />
+              </frame>
+            </frame>
+            <frame id="3311:3929" name="Container" x="25" y="354" width="340" height="1" />
+            <frame id="3311:3930" name="Container" x="25" y="371" width="340" height="123">
+              <frame id="3311:3931" name="Heading 2" x="0" y="0" width="340" height="18">
+                <text id="3311:3932" name="Price details" x="0" y="0" width="84" height="18" />
+              </frame>
+              <frame id="3311:3933" name="Container" x="0" y="18" width="340" height="105">
+                <frame id="3311:3934" name="Container" x="0" y="8" width="340" height="18">
+                  <text id="3311:3935" name="2 nights x £170.46" x="0" y="0" width="119" height="18" />
+                  <frame id="3311:3936" name="Container" x="287" y="0" width="53" height="18">
+                    <text id="3311:3937" name="£340.91" x="0" y="0" width="53" height="18" />
+                  </frame>
+                </frame>
+                <frame id="3311:3938" name="Container:margin" x="0" y="26" width="340" height="17">
+                  <frame id="3311:3939" name="Container" x="0" y="16" width="340" height="1" />
+                </frame>
+                <frame id="3311:3940" name="Container" x="0" y="43" width="340" height="34">
+                  <frame id="3311:3941" name="Container" x="0" y="16" width="65.90625" height="18">
+                    <text id="3311:3942" name="Total" x="0" y="0" width="34" height="18" />
+                    <frame id="3311:3943" name="Text:margin" x="34" y="0" width="31.90625" height="18">
+                      <frame id="3311:3944" name="Text" x="4" y="0" width="27.90625" height="18">
+                        <frame id="3311:3945" name="Container" x="0" y="0" width="27.90625" height="18">
+                          <frame id="3311:3946" name="Button - Current currency: GBP. Change payment currency" x="0" y="0" width="27.90625" height="18">
+                            <text id="3311:3947" name="GBP" x="0" y="-1" width="28" height="18" />
+                          </frame>
+                        </frame>
+                      </frame>
+                    </frame>
+                  </frame>
+                  <frame id="3311:3948" name="Container" x="284" y="16" width="56" height="18">
+                    <text id="3311:3949" name="£340.91" x="0" y="0" width="56" height="18" />
+                  </frame>
+                </frame>
+                <frame id="3311:3950" name="Container:margin" x="0" y="77" width="340" height="28">
+                  <frame id="3311:3951" name="Container" x="0" y="8" width="340" height="20">
+                    <frame id="3311:3952" name="Button" x="0" y="1" width="110.453125" height="18">
+                      <text id="3311:3953" name="Price breakdown" x="0" y="-1" width="105" height="18" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="3311:3954" name="Container:margin" x="0" y="519" width="390" height="72" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <instance id="3319:8018" name="Callouts" x="835" y="748" width="390" height="60" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

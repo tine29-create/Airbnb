@@ -1,0 +1,25 @@
+.ds-text {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.ds-text--body {
+  font-size: var(--text-body-1);
+  font-weight: 590;  /* Figma Body Copy/14pt Semibold */
+  line-height: 1;    /* Figma line-height 100% */
+}
+
+.ds-text--body-sm {
+  font-size: var(--text-body-2);
+  font-weight: 400;  /* Figma Body Copy/12pt Regular */
+  line-height: 1;    /* Figma line-height 100% */
+}
+
+.ds-text--title {
+  font-size: var(--text-title);
+  font-weight: 590;  /* Figma Header/22pt Semibold */
+  line-height: 1;    /* Figma line-height 100% */
+}
+
+.ds-text--default { color: var(--color-text); }
+.ds-text--secondary { color: var(--color-text-secondary); }

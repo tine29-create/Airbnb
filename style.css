@@ -1,0 +1,157 @@
+/* ===== BASE ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== VIEW TRANSITIONS ===== */
+.view {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== HERO ===== */
+.hero-section {
+  background-size: cover;
+  background-position: center;
+}
+
+/* ===== RESERVATION SCROLL ===== */
+.reservation-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+.reservation-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.reservation-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.reservation-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+/* ===== STAY CARD ===== */
+.stay-card {
+  transition: transform 0.2s ease;
+}
+
+.stay-card:hover {
+  transform: translateY(-2px);
+}
+
+.stay-card-img {
+  aspect-ratio: 1 / 0.95;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+  transition: transform 0.15s ease;
+}
+
+.heart-btn:hover {
+  transform: scale(1.15);
+}
+
+.heart-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.heart-btn .heart-fill {
+  fill: #FF385C;
+  stroke: #FF385C;
+}
+
+.heart-btn .heart-outline {
+  fill: rgba(0,0,0,0.5);
+  stroke: white;
+}
+
+/* ===== CHIPS ===== */
+.chip {
+  transition: all 0.2s ease;
+}
+
+.chip.active {
+  background-color: #222222;
+  color: white;
+  border-color: #222222;
+}
+
+/* ===== SERVICE TABS ===== */
+.service-tab {
+  transition: all 0.2s ease;
+}
+
+.service-tab.active {
+  opacity: 1;
+}
+
+/* ===== INSPIRATION TABS ===== */
+.insp-tab {
+  transition: all 0.2s ease;
+}
+
+.insp-tab.active {
+  color: #222222;
+}
+
+/* ===== PAYMENT OPTION ===== */
+.payment-option.selected {
+  border-color: #222222;
+  border-width: 2px;
+}
+
+/* ===== LOGO LINK ===== */
+.logo-link {
+  text-decoration: none;
+}
+
+.logo-link:hover {
+  opacity: 0.85;
+}
+
+/* ===== SCROLLBAR HIDE FOR TABS ===== */
+.service-tabs,
+.inspiration-tabs {
+  scrollbar-width: none;
+}
+
+.service-tabs::-webkit-scrollbar,
+.inspiration-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 420px !important;
+  }
+
+  .hero-section h1 {
+    font-size: 1.75rem !important;
+  }
+}

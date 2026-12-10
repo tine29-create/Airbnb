@@ -1,0 +1,3306 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Link": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2188"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "legal",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": true,
+            "external": false
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "subtle",
+            "size": "sm",
+            "disabled": false,
+            "external": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "legal",
+            "size": "sm",
+            "disabled": false,
+            "external": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Subtle, Legal, Disabled, External, Focus, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-10T05:05:55.805Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Subtle",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Legal",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "legal",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": true,
+            "external": false
+          }
+        },
+        {
+          "story": "External",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": true
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "sm",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "legal",
+            "size": "sm",
+            "disabled": false,
+            "external": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "legal",
+            "size": "md",
+            "disabled": false,
+            "external": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "e1c3db487c4a23dcfcf2a2d2c244930f17f4f14e840a95ab534872f5571ccaaa",
+        "cssHash": "4696d90b259b2d63ae0c8bd4e28616b2b6f207df426ad0aea042fd265dc0d12f",
+        "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+      }
+    },
+    "Card": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2378&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "cardType": "default"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "cardType": "room"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "cardType": "reservation"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "cardType": "confirmation",
+            "isSuperhost": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "cardType": "discount",
+            "isSuperhost": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "cardType": "map"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, Room, Reservation, Confirmation, Discount, Map; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T05:06:32.732Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "default"
+          }
+        },
+        {
+          "story": "Room",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "room"
+          }
+        },
+        {
+          "story": "Reservation",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "reservation"
+          }
+        },
+        {
+          "story": "Confirmation",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "confirmation",
+            "isSuperhost": true
+          }
+        },
+        {
+          "story": "Discount",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "discount",
+            "isSuperhost": true
+          }
+        },
+        {
+          "story": "Map",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "map"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "dac2d95244c33561875c4c36ea65386d45999c9cdf73622d1b26b346cea29242",
+        "cssHash": "672b6c71d3bd574fb15ac12a163e35da8ce0adf1bd7aa313f1558ccd2d5c19fb",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+      }
+    },
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2188"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Loading, Focus, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T10:49:16.822Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Outline",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Tertiary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "HasIcon",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Loading",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d874bed12ddf7b6c094ad2df4a9e3ec1dcfacf00979e4dbec49683d3d5bbba94",
+        "cssHash": "7643e247fe47997800a7a50a1bb048af9118426df5a9196e683d556a82c7e7e8",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "7ab2f39edee63fb2f5235e558a43d6294e12eeb16809a5245ccf2c5218f6de51"
+      }
+    },
+    "RadioButton": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=213-1943&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "orientation": "horizontal"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true,
+            "defaultChecked": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "vertical"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, Checked, WithSubText, WithSubTextChecked, Focus, Disabled, DisabledChecked, Group, GroupVertical, GroupWithSubText, ClickSelects, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-10T05:10:53.481Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Checked",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "WithSubText",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "WithSubTextChecked",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          }
+        },
+        {
+          "story": "DisabledChecked",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true,
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "Group",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "GroupVertical",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical"
+          }
+        },
+        {
+          "story": "GroupWithSubText",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical"
+          }
+        },
+        {
+          "story": "ClickSelects",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true,
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "73f975b4d60810a5a6e908eacb6b9dfe14dff24c286c8e75521c2015131d3c95",
+        "cssHash": "a207cf88a619e3b27e70912c2582b75ba0d159acd15b7a896046639e5d037dea",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+      }
+    },
+    "Text": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "spec",
+        "ref": "docs/plans/components/Text.md#revision-2"
+      },
+      "scope": [
+        {
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "secondary",
+            "dir": "auto"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h4",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h5",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "body",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h6",
+            "variant": "title",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, BodySmall, Title, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, KeyboardFlow; appearance:true; ",
+      "reviewedAt": "2026-12-10T06:04:20.444Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "BodySmall",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "secondary",
+            "dir": "auto"
+          }
+        },
+        {
+          "story": "Title",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h4",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h5",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "body",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "body-sm",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "h6",
+            "variant": "title",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "KeyboardFlow",
+          "file": "src/components/Text/Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "default"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7",
+        "cssHash": "e8343e80da969f228b08b14e5e6fc46959f2b79633b6e5c7101c7721a38e5f6d",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "7ab2f39edee63fb2f5235e558a43d6294e12eeb16809a5245ccf2c5218f6de51"
+      }
+    },
+    "SearchPillBar": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/KgDzCHDACTgd5dUPczSbgN/Assignment-2---Airbnb-UI-Kit--Community-?node-id=3313-4731"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T10:46:08.379Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/SearchPillBar/SearchPillBar.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "a6244bceae3bc4f3ca87b9a80e90b00a749d2d35734413ef0c066adf252eb25f",
+        "cssHash": "909242a1fed9fae94d8285aceac7569cc9c264db3e09835c32e7b5911197aeff",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "7ab2f39edee63fb2f5235e558a43d6294e12eeb16809a5245ccf2c5218f6de51"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "Link",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "pnpm ds:review Card",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2188"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": true,
+              "external": false
+            },
+            "states": [
+              "default",
+              "disabled"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "legal",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Subtle, Legal, Disabled, External, Focus, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+        "reviewedAt": "2026-12-10T04:51:54.748Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "disabled",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Subtle",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Legal",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Disabled",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": true,
+              "external": false
+            }
+          },
+          {
+            "story": "External",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": true
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "e1c3db487c4a23dcfcf2a2d2c244930f17f4f14e840a95ab534872f5571ccaaa",
+          "cssHash": "4696d90b259b2d63ae0c8bd4e28616b2b6f207df426ad0aea042fd265dc0d12f",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+        }
+      }
+    },
+    {
+      "component": "Card",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2378&m=dev"
+        },
+        "scope": [
+          {
+            "props": {
+              "cardType": "default"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "room"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "reservation"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "confirmation",
+              "isSuperhost": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "discount",
+              "isSuperhost": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "map"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, Room, Reservation, Confirmation, Discount, Map; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T04:52:44.856Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "default"
+            }
+          },
+          {
+            "story": "Room",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "room"
+            }
+          },
+          {
+            "story": "Reservation",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "reservation"
+            }
+          },
+          {
+            "story": "Confirmation",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "confirmation",
+              "isSuperhost": true
+            }
+          },
+          {
+            "story": "Discount",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "discount",
+              "isSuperhost": true
+            }
+          },
+          {
+            "story": "Map",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "map"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "dac2d95244c33561875c4c36ea65386d45999c9cdf73622d1b26b346cea29242",
+          "cssHash": "672b6c71d3bd574fb15ac12a163e35da8ce0adf1bd7aa313f1558ccd2d5c19fb",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+        }
+      }
+    },
+    {
+      "component": "Link",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2188"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": true,
+              "external": false
+            },
+            "states": [
+              "default",
+              "disabled"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "subtle",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "legal",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Subtle, Legal, Disabled, External, Focus, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+        "reviewedAt": "2026-12-10T04:56:38.415Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "disabled",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Subtle",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Legal",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Disabled",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": true,
+              "external": false
+            }
+          },
+          {
+            "story": "External",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": true
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "subtle",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "sm",
+              "disabled": false,
+              "external": false
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Link/Link.stories.tsx",
+            "props": {
+              "variant": "legal",
+              "size": "md",
+              "disabled": false,
+              "external": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "e1c3db487c4a23dcfcf2a2d2c244930f17f4f14e840a95ab534872f5571ccaaa",
+          "cssHash": "4696d90b259b2d63ae0c8bd4e28616b2b6f207df426ad0aea042fd265dc0d12f",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+        }
+      }
+    },
+    {
+      "component": "Card",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2378&m=dev"
+        },
+        "scope": [
+          {
+            "props": {
+              "cardType": "default"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "room"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "reservation"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "confirmation",
+              "isSuperhost": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "discount",
+              "isSuperhost": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "cardType": "map"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, Room, Reservation, Confirmation, Discount, Map; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T04:57:14.902Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "default"
+            }
+          },
+          {
+            "story": "Room",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "room"
+            }
+          },
+          {
+            "story": "Reservation",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "reservation"
+            }
+          },
+          {
+            "story": "Confirmation",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "confirmation",
+              "isSuperhost": true
+            }
+          },
+          {
+            "story": "Discount",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "discount",
+              "isSuperhost": true
+            }
+          },
+          {
+            "story": "Map",
+            "file": "src/components/Card/Card.stories.tsx",
+            "props": {
+              "cardType": "map"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "dac2d95244c33561875c4c36ea65386d45999c9cdf73622d1b26b346cea29242",
+          "cssHash": "672b6c71d3bd574fb15ac12a163e35da8ce0adf1bd7aa313f1558ccd2d5c19fb",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Yvuke9Yj73aW5x1SL6fWSL/Airbnb-UI-Kit--Community-?node-id=238-2188"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "secondary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "outline",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "tertiary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": true,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": true,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "primary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "primary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "secondary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "secondary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "outline",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "outline",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "tertiary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "tertiary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Loading, Focus, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T05:05:14.176Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Secondary",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "secondary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Outline",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "outline",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Tertiary",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "tertiary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "HasIcon",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": true,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Loading",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": true,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "secondary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "secondary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "secondary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "outline",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "outline",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "outline",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "tertiary",
+              "size": "l",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "tertiary",
+              "size": "m",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/Button/Button.stories.tsx",
+            "props": {
+              "variant": "tertiary",
+              "size": "s",
+              "hasIcon": false,
+              "loading": false,
+              "type": "button"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "d874bed12ddf7b6c094ad2df4a9e3ec1dcfacf00979e4dbec49683d3d5bbba94",
+          "cssHash": "7643e247fe47997800a7a50a1bb048af9118426df5a9196e683d556a82c7e7e8",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "8085577f8f7ed9b373cdd4c12222ca19627ea258fee07106cbcfa1ea8c9cf29e"
+        }
+      }
+    }
+  ]
+}
